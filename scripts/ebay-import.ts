@@ -6,13 +6,13 @@
 // (planEbay), capped at 3,300 per eBay quota day (this site's share of Cyberpunk Compare's keyset) however many runs there are.
 import fs from "node:fs";
 import path from "node:path";
-import { REGIONS, type RegionCode } from "@/site";
-import { dealsIn, getProducts, newestIn } from "@/lib/data";
-import { EBAY_REGION_SHARE, ebayPick, ebayQuotaDay, planEbay, type EbayItem, type EbayPrio } from "@/lib/ebay";
-import { popularity, popularNow } from "@/lib/ratings";
-import { featuredIn, homeFeaturedIn, isFeatured } from "@/lib/featured";
+import type { RegionCode } from "@/site";
+import { getProducts } from "@/lib/data";
+import { ebayPriority } from "@/lib/ebay-prio";
+import { layerHealthy } from "@/lib/data-layer";
+import { EBAY_MARKET as MARKET, EBAY_REGION_SHARE, ebayPick, ebayQuotaDay, ebaySearchSpec, planEbay, type EbayItem } from "@/lib/ebay";
+import { isFeatured } from "@/lib/featured";
 import { ACTIVE_REGIONS } from "@/lib/regions";
-import { partNoOf } from "@/lib/partno";
 import type { EbayData, Meta } from "@/lib/types";
 
 /** This site's share of Cyberpunk Compare's eBay keyset (owner, 2026-11-10). Never raised without the owner: the three sites' shares
@@ -26,18 +26,6 @@ const read = <T>(p: string, f: T): T => {
   } catch {
     return f;
   }
-};
-
-// Local sellers only, priced with postage (visitor feedback, WargameCompare
-// 2026-10-31; owner, the same day): the search asks for delivery to the region, ebayPick keeps sellers in the region
-// (any EU country for the EU), and `zip`, a central postcode, lets eBay quote real postage; ebayPick keeps
-// no listing whose postage it does not state.
-const MARKET: Partial<Record<RegionCode, { id: string; country: string; zip: string }>> = {
-  US: { id: "EBAY_US", country: "US", zip: "64101" },
-  UK: { id: "EBAY_GB", country: "GB", zip: "B1 1AA" },
-  CA: { id: "EBAY_CA", country: "CA", zip: "M5V 2T6" },
-  AU: { id: "EBAY_AU", country: "AU", zip: "2000" },
-  EU: { id: "EBAY_DE", country: "DE", zip: "60311" },
 };
 
 async function token(): Promise<string> {
@@ -55,6 +43,17 @@ async function token(): Promise<string> {
 async function main() {
   const metaPath = path.join(DATA, "public/meta.json");
   const meta = read<Meta | null>("public/meta.json", null);
+  // The rollback switch of the shared data layer pilot (DECISIONS.md, 2026-11-29): "layer" = this site's eBay rows come from
+  // scripts/data-layer.ts and this pass makes no call; anything else (the default) = the direct pass below, as before.
+  // If the layer has not answered in 36 hours, this site falls back to its own keys: the layer is never a single point of failure.
+  if ((process.env.EBAY_SOURCE || "direct") === "layer") {
+    const st = read<{ at?: string; ok?: boolean } | null>("state/data-layer-status.json", null);
+    if (layerHealthy(st, Date.now())) {
+      console.log("eBay: EBAY_SOURCE=layer, rows come from the shared data layer (scripts/data-layer.ts); no direct calls.");
+      return;
+    }
+    console.log("eBay: the shared data layer has not answered for 36 hours; falling back to this site's own keys.");
+  }
   if (!process.env.EBAY_CLIENT_ID || !process.env.EBAY_CLIENT_SECRET) {
     console.log("eBay keys not set: skipping (no-op).");
     return;
@@ -75,24 +74,7 @@ async function main() {
   const today = new Date().toISOString().slice(0, 10);
   // Never spend a call on a market the site does not show (a region with no store).
   const regions = (Object.keys(MARKET) as RegionCode[]).filter((r) => ACTIVE_REGIONS.some((x) => x.code === r));
-  // Tier 0: what the home page shows in each region; tier 1: the top of /popular
-  // and anything first seen in the last 30 days (after the launch-day catalogue,
-  // which was all "first seen" on one day); tier 2: the rest.
-  const home = new Set<string>();
-  const hot = new Set<string>();
-  for (const r of regions) {
-    const feat = featuredIn(r, products);
-    const homeFeat = homeFeaturedIn(r, products);
-    for (const f of [...popularNow(r, 8, homeFeat), ...dealsIn(r, 8, homeFeat).map((d) => d.f), ...newestIn(r, 8, homeFeat)]) home.add(`${f.ean}:${r}`);
-    for (const f of popularNow(r, 300, feat)) hot.add(`${f.ean}:${r}`);
-  }
-  const launch = products.reduce((m, f) => (f.first < m ? f.first : m), "9999");
-  const recent = new Date(Date.now() - 30 * 86_400_000).toISOString().slice(0, 10);
-  const isNew = (f: (typeof products)[number]) => f.first > launch && f.first >= recent;
-  const prio = (f: (typeof products)[number], r: RegionCode): EbayPrio => ({
-    tier: home.has(`${f.ean}:${r}`) ? 0 : hot.has(`${f.ean}:${r}`) || isNew(f) ? 1 : 2,
-    score: popularity(f, r),
-  });
+  const prio = ebayPriority(products, regions);
   // A pair whose last search found nothing waits longer (EBAY_EMPTY_RECHECK_DAYS), so the calls reach every product.
   // Calls go only to products of about US$20 or more in the region (owner, 2026-11-06, lib/featured.ts).
   const plan = planEbay(products, checked, regions, budget, prio, today, (ean, r) => !!data[ean]?.[r], isFeatured, EBAY_REGION_SHARE);
@@ -105,11 +87,10 @@ async function main() {
   let failures = 0;
   for (const { f, region } of plan) {
     const m = MARKET[region]!;
-    const cur = REGIONS.find((r) => r.code === region)!.currency;
-    // A part key (lib/partno.ts) is searched by brand + part number, and a title must carry both (ebayPick's `mustName`).
-    const pn = partNoOf(f.ean);
-    const what = pn ? `q=${encodeURIComponent(`${f.brand} ${pn}`)}` : `gtin=${f.ean}`;
-    const url = `https://api.ebay.com/buy/browse/v1/item_summary/search?${what}&limit=25&sort=price&filter=${encodeURIComponent(`buyingOptions:{FIXED_PRICE},conditionIds:{1000},deliveryCountry:${m.country},priceCurrency:${cur}`)}`;
+    // The same search the shared data layer makes (lib/ebay.ts ebaySearchSpec).
+    const spec = ebaySearchSpec(f, region)!;
+    const what = spec.q ? `q=${encodeURIComponent(spec.q)}` : `gtin=${spec.gtin}`;
+    const url = `https://api.ebay.com/buy/browse/v1/item_summary/search?${what}&limit=${spec.limit}&sort=${spec.sort}&filter=${encodeURIComponent(spec.filter)}`;
     calls++;
     const r = await fetch(url, {
       headers: {
@@ -128,7 +109,7 @@ async function main() {
       continue;
     }
     const items = ((await r.json()) as { itemSummaries?: EbayItem[] }).itemSummaries ?? [];
-    const pick = ebayPick(items, f.offers[region] ?? [], region, pn ? { brand: f.brand, pn } : undefined);
+    const pick = ebayPick(items, f.offers[region] ?? [], region, spec.mustName);
     const entry = (data[f.ean] ??= {});
     if (pick) entry[region] = pick;
     else delete entry[region];

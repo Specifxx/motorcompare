@@ -484,3 +484,20 @@ Prompt rules kept: once a visit, sharing the visit's one prompt slot with the ra
 nine seconds on the page, never while typing or over another dialog; ✕ and Escape close it (for the visit during Black
 Friday, for a week after). Premium members never see it where Premium exists. The rate card's "we don't run pop-ups" line
 became "We keep ads light", so it stays true. Released urgently on the owner's word.
+
+## 2026-11-29 · Shared data layer pilot: shadow mode, own keys kept
+
+Owner (29 Nov): Compare Empire's shared price cache is piloted here first, because MotorCompare is the smallest site
+and idle. `scripts/data-layer.ts` (daily, `data-layer.yml`, no deploy marker) publishes every eBay search this site
+wants (`data/data-layer/requests.json`, packed v2: tier 1 home daily, 2 popular/new every 3 days, 3 the rest weekly,
+4 a search that last found nothing, monthly), reads the layer's answers
+(compare-empire/compare-empire-data-layer, `cache` branch) and runs them through this site's own `ebayPick`. The
+layer never decides what a listing is. Both callers build the search from one function (`ebaySearchSpec`), so the
+layer asks eBay exactly what the direct pass asks.
+
+- `EBAY_SOURCE` (repository variable) is the switch. Unset or `direct` (now): the import's own eBay pass runs as
+  before, and the layer is only compared (`data/state/data-layer-shadow.json`). `layer`: rows come from the layer
+  and the direct pass makes no call, unless the layer has not answered for 36 hours (`layerHealthy`), when the site
+  falls back to its own keys. The layer is never a single point of failure. Rollback: `direct`.
+- Switch only after 7 days of shadow logs that agree (same or within 2%) on nearly every pair the layer answered.
+- The site keeps its own eBay keyset. No new eBay or Amazon account is ever created for the layer.

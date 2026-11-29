@@ -94,6 +94,8 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EBAY_DAILY_CAP: ${{ vars.EBAY_DAILY_CAP }}
+          # The shared data layer's switch (scripts/data-layer.ts): "layer" makes this pass a no-op. Default direct.
+          EBAY_SOURCE: ${{ vars.EBAY_SOURCE }}
         run: npx tsx scripts/ebay-import.ts
       - name: Amazon ASINs (by barcode; a no-op until a Creators API credential exists)
         # Also on an eBay-only run: it reads today's products and needs no store pass.

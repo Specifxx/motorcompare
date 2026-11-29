@@ -1,0 +1,44 @@
+name: Data layer
+
+# Compare Empire's shared data layer pilot (DECISIONS.md, 2026-11-29). Daily, before the layer's own run (just before
+# eBay's quota reset, about 07:35 UTC): publishes what this site wants searched, and compares the layer's answers with
+# the rows the site shows. EBAY_SOURCE (repository variable, default "direct") is the switch: "layer" takes the rows
+# from the layer and the import's eBay pass makes no call; "direct" is the rollback. Never calls eBay. The commit
+# subject carries no deploy marker: nothing builds.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: import-prices
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/data-layer.ts
+        env:
+          EBAY_SOURCE: ${{ vars.EBAY_SOURCE }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/data-layer data/state/data-layer-shadow.json data/state/data-layer-status.json data/public/ebay.json data/state/ebay-checked.json
+          git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
+          git commit -q -m "data: shared data layer $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 5)); done
+          exit 1
