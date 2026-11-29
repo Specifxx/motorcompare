@@ -112,6 +112,18 @@ export const CATEGORIES: Category[] = [
 /** Menu order: the easy-fit consumables first. */
 export const STEP_MENU_ORDER: CatKey[] = ["oil", "batteries", "wipers", "globes", "filters", "plugs", "brakes", "fluids", "care", "accessories", "turbo", "engine", "exhaust", "cooling", "driveline", "suspension", "electrics", "tools", "other"];
 
+/**
+ * The focus (owner, 2026-11-29): parts a buyer can choose without telling us their car, because the fit is a code or a size
+ * they read off the old part (or none at all). Only these are asked of Google, led with on the homepage and shelved as popular
+ * or deals. Every other category keeps its pages and URLs for visitors (URL freeze) but is noindex and out of the sitemap.
+ * Brakes and the performance categories fit by make, model and year, which this site does not claim to know.
+ */
+export const ESSENTIAL_CATS: CatKey[] = ["oil", "batteries", "wipers", "globes", "filters", "plugs", "fluids", "care", "accessories"];
+export const isEssentialCat = (k: CatKey): boolean => ESSENTIAL_CATS.includes(k);
+
+/** The six homepage tiles, in order. Filters, fluids and car care are one click further down the page. */
+export const HOME_TILES: CatKey[] = ["oil", "batteries", "wipers", "globes", "plugs", "accessories"];
+
 export const CAT_BY_KEY = Object.fromEntries(CATEGORIES.map((c) => [c.key, c])) as Record<CatKey, Category>;
 
 /**

@@ -1,7 +1,7 @@
 import { InlineAds } from "@/components/InlineAds";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CAT_BY_KEY, REGIONS, SITE, STEP_MENU_ORDER, byEverydayThenCount, type CatKey } from "@/site";
+import { CAT_BY_KEY, HOME_TILES, REGIONS, SITE, isEssentialCat } from "@/site";
 import { activeStores, catCounts, dealsIn, getBrands, getMeta, getProducts, newestIn } from "@/lib/data";
 import { popularNow } from "@/lib/ratings";
 import { homeFeaturedIn } from "@/lib/featured";
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-/** The homepage's category tiles: the easy-fit consumables first. */
-const HOME_STEPS: CatKey[] = STEP_MENU_ORDER.filter((k) => k !== "other");
+/** The other everyday parts, one line under the six tiles (owner, 2026-11-29). */
+const MORE_STEPS = ["filters", "fluids", "care", "brakes"] as const;
 
 const FAQ: [string, string][] = [
   [
@@ -57,8 +57,10 @@ const FAQ: [string, string][] = [
 
 export default function Home() {
   const meta = getMeta();
-  const all = getProducts();
-  const total = all.length;
+  // The focus (owner, 2026-11-29): shelves show only parts a buyer can pick without telling us their car.
+  const everything = getProducts();
+  const all = everything.filter((f) => isEssentialCat(f.cat));
+  const total = everything.length;
   const stores = Object.keys(activeStores()).length;
   const counts = catCounts();
   const brands = getBrands().slice(0, 16);
@@ -104,8 +106,8 @@ export default function Home() {
         <ChristmasBanner href={saleStrip(new Date().toISOString().slice(0, 10))?.href ?? "/boxing-day"} />
         <section className="mt-8 md:mt-16">
           <h2 data-reveal className="h-display mb-4 text-2xl md:mb-6">Shop by part</h2>
-          <div data-reveal="stagger" className="phone-rail phone-rail-sm scroller grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-            {HOME_STEPS.map((k) => CAT_BY_KEY[k]).filter((c) => counts[c.key] > 0).sort(byEverydayThenCount(counts)).map((c) => (
+          <div data-reveal="stagger" className="phone-rail phone-rail-sm scroller grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {HOME_TILES.map((k) => CAT_BY_KEY[k]).filter((c) => counts[c.key] > 0).map((c) => (
               <Link prefetch={false} key={c.key} href={`/${c.key}`} className={`tile-hover flex items-center gap-3 rounded-2xl px-3.5 py-3.5 ${CAT_TINT[c.key]}`}>
                 <span className="mo-wiggle grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-card/80">
                   <CatIcon cat={c.key} size={36} />
@@ -117,6 +119,11 @@ export default function Home() {
               </Link>
             ))}
           </div>
+                  <p className="mt-4 text-sm text-soft">
+            Also: {MORE_STEPS.map((k, n) => (
+              <span key={k}>{n > 0 && ", "}<Link prefetch={false} href={`/${k}`} className="font-semibold text-accent-deep">{CAT_BY_KEY[k].name.toLowerCase()}</Link></span>
+            ))}. Every tile tells you where to read your part&apos;s code, so you never have to say which car you drive.
+          </p>
         </section>
 
         {REGIONS.map((r) => {
