@@ -112,3 +112,15 @@ oemautoparts.ca
 brakesplus.ca
 canadianperformance.ca
 oilfilters.ca
+# oil and wiper shops (2026-11-29, the focus: oil has 115 products and wipers 8; best-effort hosts, the probe says which exist)
+opieoil.com
+amsoil.com
+oilsupermarket.com.au
+oilhq.com.au
+lubricantsonline.com.au
+wiperworld.com.au
+wiperblades.com.au
+wiperblades.ca
+wiperblades.com
+uniwiper.com.au
+ozautoelectrics.com.au
