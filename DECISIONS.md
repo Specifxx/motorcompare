@@ -524,3 +524,14 @@ different cars". The fix is the same as Compare Empire's: fewer things, the ones
   the next job, then the 20 Dec check (real Google clicks and money, else merge or shut down).
 - After release: resubmit the sitemap in Search Console and Bing, and request indexing of `/`, `/oil`, `/batteries`, `/wipers`,
   `/globes`, `/plugs`, `/accessories`.
+
+## 2026-11-29 · Pick-your-code shortcuts on the oil, battery, wiper and globe hubs
+
+Owner (29 Nov): follow the focus with the two moves that work without store rows. Oil has 115 products and wipers 8 because
+the places that sell them in Australia (Supercheap, Repco, Autopro, Superspares, Costco) cannot be read; the small AU wiper
+shops are single-brand. Each of those hubs now opens (page 1 only) with the codes people read off the old part (viscosity
+grades, battery size codes, globe types, wiper lengths in mm), each a tagged eBay and Amazon search in the visitor's own
+region (`lib/code-shortcuts.ts`, `components/CodeShortcuts.tsx`). Labelled "Ad", rel sponsored, in the HTML for every region
+with CSS showing one (`.rp-XX`), so the hub stays one cached copy. No price, no estimate and no fit claim on them (Amazon's
+rule: no non-API number on an Amazon row). `partCode` now reads N50ZZ as printed (it stopped at N50Z).
+Next: store probe for more US and Canadian oil and wiper shops; Supercheap Auto on Commission Factory again about 6 Dec.
