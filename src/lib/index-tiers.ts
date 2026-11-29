@@ -8,14 +8,21 @@
 //     demand proxy until Search Console has data. Products outside it stay indexable
 //     and linked from their category and brand pages; only the sitemap leaves them
 //     out. Widen it (inSitemap -> isIndexable) once Search Console shows it indexed.
-import { SITE } from "@/site";
+import { SITE, isEssentialCat } from "@/site";
 import { widelyStocked } from "./focus";
 import type { Product } from "./types";
 
 /** A category hub with fewer products than this is noindex and out of the sitemap (wiper blades and fluids had none at launch). */
 export const CAT_MIN_INDEXED = 3;
 
+/** A category hub asks to be indexed only when it is a focus category (owner, 2026-11-29) with at least CAT_MIN_INDEXED products. */
+export function catIndexable(cat: Product["cat"], count: number): boolean {
+  return isEssentialCat(cat) && count >= CAT_MIN_INDEXED;
+}
+
 export function isIndexable(f: Product): boolean {
+  // The focus (owner, 2026-11-29): outside the essentials the page stays for visitors, but Google is not asked for it.
+  if (!isEssentialCat(f.cat)) return false;
   const orderable = Object.values(f.offers).some((o) => o?.some((x) => x.st !== "out"));
   const compared = Object.values(f.offers).some((o) => (o?.length ?? 0) >= SITE.minStoresPerRegion);
   // Two-store pages are listed for visitors (lib/focus.ts comparable) but Google is only asked for the widely stocked ones.

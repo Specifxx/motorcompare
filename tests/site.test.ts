@@ -116,8 +116,8 @@ test("the site is MotorCompare on motorcompare.app", () => {
 
 test("the homepage's part tiles lead with the parts you can fit yourself", () => {
   const src = fs.readFileSync("src/app/page.tsx", "utf8");
-  assert.match(src, /const HOME_STEPS: CatKey\[\] = STEP_MENU_ORDER\.filter\(\(k\) => k !== "other"\)/);
-  assert.match(src, /counts\[c\.key\] > 0\)\.sort\(byEverydayThenCount\(counts\)\)/, "only sections with stock, everyday parts first, then the biggest");
+  assert.match(src, /HOME_TILES\.map\(\(k\) => CAT_BY_KEY\[k\]\)\.filter\(\(c\) => counts\[c\.key\] > 0\)/, "six focus tiles, only those with stock");
+  assert.match(src, /everything\.filter\(\(f\) => isEssentialCat\(f\.cat\)\)/, "shelves show only the focus categories (owner, 2026-11-29)");
   assert.ok(!/CATEGORIES\.(filter|map)/.test(src), "the homepage lists its own tiles, not every category");
 });
 

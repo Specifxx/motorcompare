@@ -504,3 +504,23 @@ layer asks eBay exactly what the direct pass asks.
 
 Parked the same day (owner, 29 Nov: "no point having this"): `data-layer.yml` lost its schedule, so nothing runs and
 nothing is committed. The code and the `EBAY_SOURCE` switch stay (default direct, so the site behaves as before).
+
+## 2026-11-29 · Focus: everyday parts a buyer can pick without telling us their car
+
+Owner (29 Nov): the site earns A$0 with 43,704 products, most of them enthusiast stock (tuning, suspension, turbo, "other") that fits
+one car and that few people search for; "target where the demand's at", as DexCompare did with sealed Pokémon, and "people have
+different cars". The fix is the same as Compare Empire's: fewer things, the ones with demand.
+
+- `ESSENTIAL_CATS` (`src/site.ts`): oil, batteries, wipers, globes, filters, plugs, fluids, care, accessories. Fit is a code or a
+  size read off the old part, or none at all. Brakes and the performance categories fit by make, model and year, which the site
+  does not claim to know, so they are out of the focus.
+- Only the focus asks to be indexed: `isIndexable` is false outside it (so the sitemap, which builds on it, leaves it out), and a
+  category hub is indexable only inside it (`catIndexable`). Nothing is removed: every URL still works (URL freeze), the products
+  stay searchable and linked for visitors, noindex follow.
+- Homepage: six tiles (oil, batteries, wipers, globes, plugs, gadgets), one line to filters, fluids, car care and brakes, and the
+  popular, savings and new shelves draw only from the focus. Nothing else changes.
+- Not done, on purpose: no registration-plate or make-and-model lookup (paid data, and fitment is never claimed); no cull of the
+  rest of the catalogue. Coverage of the focus is thin (oil 115, wipers 8 products): widening the import for those categories is
+  the next job, then the 20 Dec check (real Google clicks and money, else merge or shut down).
+- After release: resubmit the sitemap in Search Console and Bing, and request indexing of `/`, `/oil`, `/batteries`, `/wipers`,
+  `/globes`, `/plugs`, `/accessories`.
