@@ -1,60 +1,112 @@
-# Car parts store probe 2026-11-10
+# Car parts store probe 2026-11-29
 
-121 candidates, 48 readable (44 Shopify, 4 WooCommerce), across currencies.
+123 candidates, 102 readable (100 Shopify, 2 WooCommerce), across currencies.
 
-Barcodes sold by 2+ AUD shops: USD 0, CAD 0, GBP 0. Part numbers (SKU) in 2+ AUD shops: USD 208, CAD 0, GBP 0.
+Barcodes sold by 2+ AUD shops: USD 27, CAD 0, GBP 0, AUD 0. Part numbers (SKU) in 2+ AUD shops: USD 13084, CAD 1, GBP 30, AUD 0.
 
 | Shop | Platform | Cur | Products | Car parts | oil | battery | wiper | globe | filter | plug | brake | coolant | care | EAN | Sample barcode | Codes | PNs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| https://bestparts.ca | shopify | CAD | 3000 | 2745 | 30 | 34 | 6 | 19 | 97 | 0 | 1643 | 7 | 0 | 0 | 14/30 | 14 | 2699 |
-| https://maperformance.com | shopify | USD | 3000 | 2664 | 1 | 2 | 0 | 1 | 1 | 0 | 8 | 11 | 0 | 0 | 0/17 | 0 | 4246 |
-| https://brakesg.com | woocommerce | USD | 3000 | 2425 | 0 | 0 | 0 | 0 | 0 | 0 | 535 | 0 | 0 | 0 | -/- | 0 | 3000 |
-| https://partsource.ca | shopify | CAD | 3000 | 2403 | 30 | 3 | 327 | 14 | 109 | 28 | 51 | 138 | 8 | 0 | 0/30 | 0 | 0 |
-| https://carmats.co.uk | shopify | GBP | 3000 | 2360 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 4/12 | 6 | 1261 |
-| https://jhpusa.com | shopify | USD | 3000 | 2185 | 13 | 13 | 4 | 3 | 23 | 11 | 92 | 113 | 7 | 0 | 0/30 | 0 | 6280 |
-| https://autopartsxs.com | woocommerce | USD | 3000 | 1934 | 24 | 6 | 1 | 4 | 42 | 6 | 91 | 255 | 1 | 0 | -/- | 0 | 2917 |
-| https://partifyusa.com | shopify | USD | 3000 | 1775 | 0 | 0 | 2 | 3 | 0 | 0 | 0 | 66 | 0 | 0 | 0/30 | 0 | 35469 |
-| https://urotuning.com | shopify | USD | 3000 | 1678 | 1 | 0 | 0 | 0 | 0 | 0 | 1251 | 2 | 17 | 0 | 0/30 | 0 | 3041 |
-| https://stmtuned.com | shopify | USD | 3000 | 1574 | 112 | 19 | 5 | 1 | 145 | 11 | 55 | 120 | 0 | 0 | 5/30 | 5 | 4792 |
-| https://auxito.com | shopify | USD | 1529 | 1449 | 1 | 9 | 7 | 663 | 1 | 3 | 0 | 3 | 0 | 0 | 0/30 | 0 | 1296 |
-| https://amotopart.com | shopify | USD | 3000 | 1401 | 1 | 3 | 0 | 2 | 88 | 0 | 33 | 13 | 0 | 0 | 0/30 | 0 | 2960 |
-| https://hybrid-racing.com | shopify | USD | 3000 | 1333 | 18 | 17 | 4 | 10 | 54 | 19 | 26 | 108 | 0 | 0 | 0/30 | 0 | 4932 |
-| https://auxbeam.com | shopify | USD | 1833 | 1093 | 0 | 1 | 0 | 679 | 0 | 0 | 0 | 0 | 0 | 1 | 30/30 | 77 | 2589 |
-| https://lasfit.com | shopify | USD | 1135 | 854 | 0 | 0 | 0 | 194 | 0 | 0 | 0 | 0 | 0 | 0 | 18/30 | 28 | 1319 |
-| https://deatschwerks.com | shopify | USD | 1855 | 776 | 0 | 3 | 0 | 0 | 111 | 0 | 0 | 0 | 0 | 0 | 2/30 | 1 | 1088 |
-| https://sbfilters.com | shopify | USD | 974 | 713 | 0 | 2 | 0 | 0 | 252 | 0 | 0 | 12 | 0 | 0 | 16/30 | 19 | 735 |
-| https://lowbrowcustoms.com | shopify | USD | 3000 | 700 | 14 | 30 | 0 | 1 | 29 | 21 | 98 | 0 | 0 | 0 | 0/30 | 0 | 207 |
-| https://subimods.com | shopify | USD | 3000 | 672 | 5 | 2 | 7 | 32 | 41 | 2 | 154 | 63 | 8 | 0 | 3/30 | 3 | 3767 |
-| https://jdmenginepro.com | shopify | USD | 694 | 658 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 2 |
-| https://fuelinjectorclinic.com | shopify | USD | 920 | 555 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1408 |
-| https://carzilla.ca | shopify | CAD | 3000 | 512 | 0 | 25 | 2 | 1 | 1 | 0 | 2 | 0 | 341 | 0 | 18/30 | 22 | 3664 |
-| https://princetires.ca | shopify | CAD | 3000 | 434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0/0 | 7 | 1842 |
-| https://zzperformance.com | shopify | USD | 1665 | 390 | 12 | 5 | 2 | 0 | 35 | 26 | 37 | 43 | 0 | 0 | 0/30 | 0 | 2064 |
-| https://elitetruck.com | shopify | USD | 3000 | 385 | 0 | 2 | 0 | 20 | 0 | 0 | 0 | 1 | 0 | 0 | 0/4 | 0 | 2564 |
-| https://performancebyie.com | shopify | USD | 324 | 238 | 0 | 0 | 1 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 7/7 | 7 | 397 |
-| https://dubsandtires.com | shopify | USD | 669 | 230 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0/4 | 0 | 262 |
-| https://3wliners.com | shopify | USD | 326 | 209 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1/1 | 2 | 583 |
-| https://valvetronic.com | shopify | USD | 218 | 173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 631 |
-| https://wolfbox.com | shopify | USD | 157 | 149 | 0 | 12 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0/12 | 0 | 99 |
-| https://www.mactools.com | shopify | USD | 3000 | 136 | 0 | 13 | 0 | 7 | 1 | 12 | 7 | 0 | 72 | 0 | 1/30 | 1 | 3607 |
-| https://venommotorsportsusa.com | shopify | USD | 1719 | 132 | 2 | 43 | 0 | 1 | 12 | 6 | 36 | 7 | 0 | 0 | 0/30 | 0 | 473 |
-| https://batterytender.com | shopify | USD | 125 | 107 | 0 | 95 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27/29 | 27 | 75 |
-| https://717supply.com | shopify | USD | 431 | 89 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0/2 | 0 | 6196 |
-| https://muc-off.com | shopify | GBP | 432 | 81 | 0 | 4 | 0 | 1 | 3 | 0 | 4 | 0 | 71 | 0 | 26/30 | 31 | 123 |
-| https://ancel.com | shopify | USD | 91 | 63 | 0 | 27 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 0 | 9/15 | 10 | 183 |
-| https://ultracarmats.com | shopify | GBP | 58 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1 |
-| https://bankspower.com | shopify | USD | 324 | 28 | 7 | 0 | 0 | 0 | 14 | 0 | 0 | 0 | 0 | 0 | 14/21 | 25 | 142 |
-| https://redtigercam.com | shopify | USD | 166 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 115 |
-| https://enrforce.com | shopify | USD | 256 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0/2 | 0 | 100 |
-| https://innova.com | shopify | USD | 83 | 18 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2/2 | 2 | 35 |
-| https://decked.com | shopify | USD | 105 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 390 |
-| https://restoridesgarage.com | shopify | USD | 55 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 3 |
-| https://distausa.com | shopify | USD | 3000 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 3842 |
-| https://topdon.com | shopify | USD | 160 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 17 |
-| https://champion.com | shopify | USD | 901 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 4015 |
-| https://injectorrx.com | woocommerce | USD | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | -/- | 0 | 0 |
-| https://obdlink.com | woocommerce | USD | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | -/- | 0 | 0 |
+| https://wiperblades.co.uk | shopify | GBP | 3000 | 3000 | 0 | 0 | 3000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/30 | 0 | 15 |
+| https://morepowertuning.com | shopify | USD | 3000 | 2986 | 1 | 3 | 10 | 4 | 35 | 0 | 113 | 45 | 7 | 0 | 28/30 | 28 | 3042 |
+| https://importimageracing.com | shopify | USD | 3000 | 2928 | 77 | 15 | 3 | 4 | 31 | 24 | 219 | 239 | 1 | 0 | 30/30 | 30 | 2916 |
+| https://r44performance.com | shopify | GBP | 3000 | 2916 | 7 | 0 | 0 | 0 | 30 | 0 | 903 | 5 | 0 | 0 | 15/30 | 15 | 2044 |
+| https://carandtruckremotes.com | shopify | USD | 3000 | 2582 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 684 |
+| https://hpsperformanceproducts.com | shopify | USD | 3000 | 2529 | 152 | 0 | 0 | 53 | 265 | 0 | 0 | 1720 | 9 | 0 | 30/30 | 27 | 6904 |
+| https://uniwiper.com.au | woocommerce | AUD | 2518 | 2514 | 0 | 0 | 2512 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | -/- | 0 | 2518 |
+| https://bmptuning.com | shopify | USD | 3000 | 2427 | 1 | 1 | 0 | 0 | 6 | 0 | 1772 | 0 | 0 | 0 | 0/30 | 0 | 3229 |
+| https://caautoparts.com | shopify | USD | 3000 | 2301 | 1 | 3 | 0 | 9 | 6 | 1166 | 0 | 7 | 0 | 0 | 29/30 | 29 | 2993 |
+| https://jdcustomsusa.com | shopify | USD | 3000 | 2291 | 0 | 4 | 1 | 3 | 82 | 2 | 1803 | 15 | 1 | 0 | 30/30 | 30 | 3325 |
+| https://slrspeed.com | shopify | USD | 3000 | 2163 | 2 | 9 | 620 | 12 | 32 | 3 | 2 | 49 | 3 | 0 | 0/30 | 0 | 1360 |
+| https://vuduperformance.com | shopify | GBP | 3000 | 1970 | 114 | 4 | 0 | 0 | 20 | 4 | 13 | 32 | 4 | 0 | 0/30 | 0 | 20893 |
+| https://paintnship.com | shopify | USD | 3000 | 1956 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0 | 2131 |
+| https://amtuning.ca | shopify | CAD | 3000 | 1871 | 1 | 0 | 0 | 4 | 60 | 4 | 125 | 15 | 0 | 0 | 27/30 | 27 | 3984 |
+| https://pitstopusa.com | shopify | USD | 3000 | 1864 | 124 | 7 | 0 | 7 | 767 | 17 | 64 | 82 | 4 | 0 | 6/30 | 6 | 3041 |
+| https://tcpglobal.com | shopify | USD | 3000 | 1838 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 6/6 | 6 | 2262 |
+| https://midwestbimmersupply.com | shopify | USD | 3000 | 1784 | 2 | 0 | 0 | 44 | 200 | 0 | 0 | 26 | 2 | 0 | 28/30 | 28 | 4518 |
+| https://bayoptiks.com | shopify | USD | 2735 | 1697 | 0 | 0 | 0 | 2 | 0 | 0 | 37 | 3 | 0 | 0 | 0/30 | 0 | 4130 |
+| https://partify.ca | shopify | CAD | 3000 | 1664 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 22 | 0 | 0 | 0/25 | 0 | 80306 |
+| https://coverking.com | shopify | USD | 3000 | 1560 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 3568 |
+| https://bimmerplug.com | shopify | USD | 1831 | 1527 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0/2 | 0 | 59 |
+| https://partsology.com | shopify | USD | 3000 | 1459 | 0 | 0 | 0 | 40 | 0 | 1 | 0 | 0 | 0 | 0 | 9/9 | 11 | 2903 |
+| https://caliraisedled.com | shopify | USD | 1648 | 1333 | 0 | 3 | 1 | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 4/8 | 7 | 14622 |
+| https://retromanufacturing.com | shopify | USD | 3000 | 1222 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0 | 4222 |
+| https://autopainthq.com | shopify | USD | 3000 | 1218 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 0/5 | 0 | 663 |
+| https://tacomalifestyle.com | shopify | USD | 3000 | 1218 | 0 | 14 | 1 | 8 | 12 | 0 | 0 | 0 | 35 | 6 | 21/30 | 32 | 12077 |
+| https://sdhqoffroad.com | shopify | USD | 3000 | 1085 | 4 | 15 | 0 | 1 | 8 | 3 | 53 | 21 | 0 | 1 | 0/30 | 1 | 3803 |
+| https://eliteautogear.com | shopify | USD | 1909 | 1068 | 0 | 70 | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | 25/30 | 25 | 1871 |
+| https://kiesmotorsports.com | shopify | USD | 2249 | 1066 | 1 | 0 | 2 | 0 | 13 | 22 | 29 | 17 | 0 | 0 | 13/30 | 13 | 3045 |
+| https://k-tecracing.com | shopify | GBP | 2218 | 1036 | 32 | 10 | 14 | 0 | 62 | 23 | 82 | 68 | 1 | 154 | 0/30 | 154 | 2277 |
+| https://mizumoauto.com | shopify | USD | 3000 | 1023 | 111 | 33 | 44 | 12 | 296 | 34 | 114 | 157 | 0 | 0 | 0/30 | 0 | 2913 |
+| https://extremeonlinestore.com | shopify | USD | 2023 | 946 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0/4 | 0 | 2785 |
+| https://4runnerlifestyle.com | shopify | USD | 3000 | 936 | 0 | 42 | 1 | 38 | 6 | 0 | 1 | 0 | 35 | 3 | 21/30 | 29 | 12194 |
+| https://speedzone-web.com | shopify | USD | 3000 | 926 | 0 | 5 | 0 | 1 | 17 | 1 | 191 | 13 | 1 | 0 | 20/30 | 20 | 2941 |
+| https://torque-gt.co.uk | shopify | GBP | 3000 | 926 | 2 | 0 | 0 | 0 | 13 | 10 | 11 | 24 | 0 | 0 | 0/30 | 0 | 2971 |
+| https://autorimshop.com | shopify | USD | 3000 | 900 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0/2 | 0 | 1090 |
+| https://issautomotive.com | shopify | USD | 1193 | 861 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 10 | 0/1 | 10 | 898 |
+| https://darwinproaero.com | shopify | USD | 2068 | 848 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0/5 | 0 | 5574 |
+| https://vmcchineseparts.com | shopify | USD | 3000 | 726 | 2 | 23 | 0 | 2 | 61 | 17 | 109 | 8 | 0 | 0 | 0/30 | 0 | 2904 |
+| https://prlmotorsports.com | shopify | USD | 792 | 597 | 1 | 3 | 2 | 0 | 22 | 5 | 26 | 11 | 0 | 0 | 0/30 | 0 | 847 |
+| https://carsupplieswarehouse.com | shopify | USD | 1342 | 566 | 0 | 24 | 0 | 1 | 0 | 0 | 1 | 0 | 392 | 0 | 17/30 | 26 | 2227 |
+| https://bebuyby.com | shopify | GBP | 3000 | 545 | 1 | 25 | 1 | 6 | 3 | 2 | 0 | 1 | 59 | 0 | 0/30 | 0 | 15229 |
+| https://motionraceworks.com | shopify | USD | 2122 | 513 | 3 | 1 | 0 | 0 | 38 | 0 | 77 | 28 | 1 | 0 | 0/30 | 0 | 1455 |
+| https://burgertuning.com | shopify | USD | 649 | 506 | 0 | 1 | 0 | 0 | 17 | 19 | 3 | 10 | 0 | 0 | 0/30 | 0 | 1282 |
+| https://aeroflowdynamics.com | shopify | USD | 540 | 442 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0 | 817 |
+| https://alpharexusa.com | shopify | USD | 717 | 431 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 958 |
+| https://f150leds.com | shopify | USD | 549 | 428 | 0 | 0 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 0/18 | 0 | 463 |
+| https://kspmotor.com | shopify | USD | 740 | 412 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1/1 | 1 | 528 |
+| https://carsilks.com | shopify | USD | 399 | 392 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 0 |
+| https://ind-distribution.com | shopify | USD | 729 | 389 | 1 | 1 | 1 | 0 | 3 | 0 | 2 | 2 | 0 | 0 | 0/10 | 0 | 1252 |
+| https://rgbhalokits.com | shopify | USD | 827 | 377 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 2/5 | 14 | 1021 |
+| https://hirevsports.com | shopify | USD | 446 | 362 | 0 | 0 | 3 | 0 | 0 | 0 | 14 | 0 | 0 | 0 | 0/17 | 0 | 998 |
+| https://tcbros.com | shopify | USD | 2020 | 336 | 4 | 27 | 0 | 2 | 24 | 18 | 80 | 0 | 2 | 0 | 1/30 | 1 | 5 |
+| https://ppepower.com | shopify | USD | 1019 | 335 | 57 | 3 | 0 | 25 | 33 | 0 | 0 | 107 | 0 | 1 | 28/30 | 33 | 5 |
+| https://nvx.com | shopify | USD | 713 | 321 | 0 | 15 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 11/16 | 11 | 649 |
+| https://powerfuluk.com | shopify | GBP | 3000 | 318 | 0 | 31 | 32 | 61 | 25 | 2 | 7 | 9 | 0 | 0 | 0/30 | 0 | 2950 |
+| https://kimblade.com | shopify | USD | 288 | 285 | 0 | 0 | 285 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/30 | 0 | 304 |
+| https://subiesupplyco.ca | shopify | CAD | 3000 | 284 | 8 | 4 | 0 | 5 | 30 | 0 | 53 | 25 | 0 | 0 | 5/29 | 7 | 3004 |
+| https://boostautoparts.com | shopify | USD | 621 | 216 | 0 | 0 | 0 | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0/19 | 0 | 3406 |
+| https://carlightbulb.com | shopify | GBP | 241 | 204 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0 | 244 |
+| https://dv8offroad.com | shopify | USD | 479 | 201 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 540 |
+| https://mountunestore.com | shopify | GBP | 373 | 182 | 5 | 2 | 0 | 0 | 16 | 7 | 26 | 1 | 0 | 0 | 0/30 | 0 | 564 |
+| https://stingerdrive.com | shopify | USD | 295 | 149 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1/1 | 1 | 267 |
+| https://autoyunn.com | shopify | USD | 388 | 141 | 0 | 6 | 4 | 1 | 0 | 2 | 1 | 0 | 4 | 222 | 0/16 | 222 | 84 |
+| https://unitedrvparts.com | shopify | USD | 3000 | 140 | 2 | 32 | 20 | 22 | 12 | 2 | 0 | 0 | 1 | 0 | 6/29 | 6 | 1550 |
+| https://vbeltguys.com | shopify | USD | 3000 | 134 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1386 |
+| https://monstertransmission.com | shopify | USD | 2168 | 108 | 5 | 0 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 1/6 | 1 | 3420 |
+| https://diamondbackcovers.com | shopify | USD | 248 | 99 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 822 |
+| https://mustangseats.com | shopify | USD | 737 | 99 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 650 |
+| https://autofinesse.com | shopify | GBP | 181 | 91 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 | 0 | 26/30 | 40 | 197 |
+| https://typesauto.com | shopify | USD | 228 | 79 | 0 | 6 | 0 | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 27/28 | 23 | 242 |
+| https://ultrabrightlightz.com | shopify | USD | 772 | 79 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0/3 | 0 | 1533 |
+| https://icarsoft-us.com | shopify | USD | 144 | 75 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1/1 | 1 | 66 |
+| https://hornblasters.com | shopify | USD | 670 | 74 | 0 | 1 | 0 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 5/13 | 5 | 890 |
+| https://tkmauto.com | shopify | USD | 111 | 67 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 55 |
+| https://autostopeliminator.com | shopify | USD | 126 | 63 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 70 |
+| https://fifteen52.com | shopify | USD | 225 | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 484 |
+| https://ethoscarcare.com | shopify | USD | 131 | 58 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 43 | 0 | 16/30 | 23 | 120 |
+| https://kryptoniteproducts.com | shopify | USD | 195 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 175 |
+| https://electroandcompany.com | shopify | USD | 709 | 47 | 0 | 28 | 2 | 0 | 0 | 0 | 17 | 0 | 0 | 0 | 0/30 | 0 | 159 |
+| https://detailking.com | shopify | USD | 239 | 45 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 0 | 0/22 | 0 | 215 |
+| https://topdon.us | shopify | USD | 193 | 43 | 0 | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16/21 | 16 | 130 |
+| https://vinylfrog.com | shopify | USD | 325 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1711 |
+| https://soflocustomparts.com | shopify | USD | 154 | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 88 |
+| https://magnusonsuperchargers.com | shopify | USD | 202 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0/2 | 0 | 434 |
+| https://3dmatsusa.com | shopify | USD | 80 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 680 |
+| https://ezcarcare.co.uk | shopify | GBP | 85 | 25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 | 19/24 | 27 | 66 |
+| https://por15.com | shopify | USD | 52 | 25 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 4 | 0 | 6/7 | 17 | 3 |
+| https://gasmonkeygarage.com | shopify | USD | 181 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0/5 | 0 | 607 |
+| https://innovv.com | shopify | USD | 118 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 134 |
+| https://westengw.com | shopify | USD | 202 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1180 |
+| https://tirestreets.co.uk | shopify | GBP | 430 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 0 |
+| https://theautolinkr.com | shopify | USD | 13 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 3 |
+| https://uscargocontrol.com | shopify | USD | 3000 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 2973 |
+| https://methodracewheels.com | shopify | USD | 363 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 1478 |
+| https://konigwheels.com | shopify | USD | 106 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0/0 | 0 | 1212 |
+| https://seatcoversolutions.com | shopify | USD | 23 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 29 |
+| https://store.autel.com | shopify | USD | 127 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 265 |
+| https://olsatools.com | shopify | USD | 112 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 2/2 | 3 | 479 |
+| https://tirestreets.com | shopify | USD | 42 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 0 |
+| https://oilsdirect.co.uk | shopify | GBP | 300 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/0 | 0 | 2 |
+| https://wowo.co.uk | woocommerce | GBP | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | -/- | 0 | 0 |
 
-Not readable: accel.com (HTTP 404), autel.com (HTTP 404), batteriesinaflash.com (HTTP 406), batterysharks.com (HTTP 404), bavarianautosport.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), bimmerworld.com (Unexpected token '<', "
-<!DOCTYPE "... is not valid JSON), blauparts.com (HTTP 403), bluedriver.com (fetch failed), bossperformance.com (fetch failed), brakedynamic.com (fetch failed), canadawheels.com (HTTP 404), carbonfiberparts.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), carbonoil.com (HTTP 403), carolinaperformance.com (HTTP 404), carparts.ca (fetch failed), chevyparts.com (HTTP 404), clore.com (HTTP 404), cobbtuning.com (HTTP 403), deka.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), denso.com (fetch failed), dtauto.ca (HTTP 404), ecstuning.com (HTTP 403), extremeterrain.com (HTTP 404), fastcarparts.ca (fetch failed), fastenerworld.com (fetch failed), foxwell.com (HTTP 404), fuelsystemsolutions.com (HTTP 400), fullraceperformance.com (fetch failed), importautoparts.ca (fetch failed), interstatebatteries.com (HTTP 404), kendall.com (fetch failed), launchtech.com (HTTP 404), lifeline-batteries.com (fetch failed), liquimoly.us (fetch failed), lmr.com (HTTP 403), lubegard.com (fetch failed), lucasoil.com (HTTP 404), msdignition.com (HTTP 404), ngkspark.com (HTTP 403), noco.com (HTTP 404), nology.com (HTTP 404), nwperformance.com (HTTP 404), oilfiltersales.com (HTTP 404), ontariospeed.ca (fetch failed), paragon-performance.com (Unexpected token '<', "<!doctype "... is not valid JSON), partsrunner.com (HTTP 404), pennzoil.com (HTTP 403), perfspeed.ca (fetch failed), quakerstate.com (HTTP 403), redline360.com (fetch failed), rislone.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), rotella.com (HTTP 403), royalpurple.com (Unexpected token '<', "<!doctype "... is not valid JSON), rpmwholesale.com (fetch failed), sealoilsolutions.com (fetch failed), shell-lubricants.com (HTTP 404), shopcarid.com (fetch failed), speedfactory.ca (HTTP 404), speedofficial.com (fetch failed), streetwiseperformance.com (HTTP 404), supertechperformance.com (HTTP 404), t1race.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), taylorvertex.com (Unexpected token '<', "
-<!doctype "... is not valid JSON), techron.com (fetch failed), ttrperformance.com (fetch failed), tunerworks.com (HTTP 404), tuningcanada.com (fetch failed), turn14.com (HTTP 404), valvoline.com (HTTP 404), vividracing.com (HTTP 403), vwparts.com (fetch failed), walbro.com (HTTP 404), xsbattery.com (Unexpected token '<', "<!DOCTYPE "... is not valid JSON)
+Not readable: amsoil.com (HTTP 403), autobrite-direct.co.uk (Unexpected token '<', "<!DOCTYPE "... is not valid JSON), brakesplus.ca (fetch failed), canadianperformance.ca (HTTP 404), carbibles.co.uk (fetch failed), carcareproducts.co.uk (HTTP 404), cleanyourcar.co.uk (HTTP 404), detailingworld.co.uk (HTTP 406), kanter.com (HTTP 403), lubricantsonline.com.au (fetch failed), oemautoparts.ca (fetch failed), oilfilters.ca (fetch failed), oilhq.com.au (fetch failed), oilsupermarket.com.au (fetch failed), opieoil.com (fetch failed), ozautoelectrics.com.au (fetch failed), planetsxs.com (HTTP 403), wiperblades.ca (HTTP 404), wiperblades.com (fetch failed), wiperblades.com.au (429), wiperworld.com.au (fetch failed)
