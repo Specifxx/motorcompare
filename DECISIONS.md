@@ -501,3 +501,6 @@ layer asks eBay exactly what the direct pass asks.
   falls back to its own keys. The layer is never a single point of failure. Rollback: `direct`.
 - Switch only after 7 days of shadow logs that agree (same or within 2%) on nearly every pair the layer answered.
 - The site keeps its own eBay keyset. No new eBay or Amazon account is ever created for the layer.
+
+Parked the same day (owner, 29 Nov: "no point having this"): `data-layer.yml` lost its schedule, so nothing runs and
+nothing is committed. The code and the `EBAY_SOURCE` switch stay (default direct, so the site behaves as before).

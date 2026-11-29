@@ -5,9 +5,8 @@ name: Data layer
 # the rows the site shows. EBAY_SOURCE (repository variable, default "direct") is the switch: "layer" takes the rows
 # from the layer and the import's eBay pass spends at most a small fallback budget; "direct" is the rollback. Never calls eBay. The commit
 # subject carries no deploy marker: nothing builds.
+# PARKED (owner, 2026-11-29): no schedule. Run it by hand only if the shared cache is revived.
 on:
-  schedule:
-    - cron: "20 5 * * *"
   workflow_dispatch:
 
 concurrency:
