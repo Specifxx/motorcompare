@@ -232,6 +232,18 @@ async function main() {
       return judgePartnerFeeds(fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as PartnerPricesFile) : null);
     }),
     check("Amazon ASINs", () => judgeAmazon(Object.fromEntries((["US", "UK", "CA", "EU", "AU"] as RegionCode[]).map((r) => [r, readAsinStatus(r)])))),
+    // The shared data layer pilot (DECISIONS.md 2026-11-29): its daily run, and in layer mode whether the layer still answers.
+    check("Shared data layer", () => {
+      const f = path.join(DATA, "../state/data-layer-status.json");
+      if (!fs.existsSync(f)) return { status: "warn", detail: "no data layer run yet (data-layer.yml)" };
+      const st = JSON.parse(fs.readFileSync(f, "utf8")) as { at?: string; ok?: boolean; coverage?: Record<string, number> };
+      const age = st.at ? (Date.now() - Date.parse(st.at)) / 3_600_000 : Infinity;
+      const cov = Object.entries(st.coverage ?? {}).map(([m, c]) => `${m} ${Math.round(c * 100)}%`).join(", ") || "no answers yet";
+      const live = process.env.EBAY_SOURCE === "layer";
+      if (age > 48) return { status: live ? "fail" : "warn", detail: `data layer run ${age.toFixed(0)}h ago` };
+      if (live && !st.ok) return { status: "warn", detail: `layer mode, but the layer covers too little (${cov}): the eBay pass falls back to its own keys` };
+      return { status: "ok", detail: `${live ? "live" : "shadow"}; fresh answers: ${cov}` };
+    }),
     check("eBay listings", () => {
       if (!process.env.EBAY_CLIENT_ID) return { status: "warn", detail: "EBAY_CLIENT_ID not set in GitHub secrets: no eBay listings yet (search links still earn)" };
       if (!meta.ebay) return { status: "warn", detail: "no eBay run recorded yet" };

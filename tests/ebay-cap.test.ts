@@ -8,7 +8,7 @@ const src = fs.readFileSync("scripts/ebay-import.ts", "utf8");
 
 test("3,300 calls a day, and the variable can only lower it", () => {
   assert.match(src, /const EBAY_MAX_DAILY_CALLS = 3300;/);
-  assert.match(src, /Math\.min\(EBAY_MAX_DAILY_CALLS, Number\(process\.env\.EBAY_DAILY_CAP \|\| EBAY_MAX_DAILY_CALLS\)\)/);
+  assert.match(src, /Math\.min\(EBAY_MAX_DAILY_CALLS, Number\(process\.env\.EBAY_DAILY_CAP \|\| EBAY_MAX_DAILY_CALLS\), layerOk \? LAYER_FALLBACK_CALLS : Infinity\)/);
 });
 
 test("only the site's own regions are searched", () => {

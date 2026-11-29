@@ -2,6 +2,7 @@
 // above the stores, never counted as a store and never the "best price".
 import { REGION_BY_CODE, type RegionCode } from "@/site";
 import { median } from "./merge";
+import { partNoOf } from "./partno";
 import { readTitle } from "./title";
 import type { EbayPick, Product, Offer } from "./types";
 
@@ -186,4 +187,42 @@ export function planEbay(
 /** eBay's call quota resets at midnight Pacific time: the day calls count against. */
 export function ebayQuotaDay(d: Date = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+
+/** Each region's eBay marketplace, delivery country and a central postcode, so eBay quotes real postage (local sellers only:
+ *  visitor feedback, WargameCompare 2026-10-31; owner, the same day). */
+export const EBAY_MARKET: Partial<Record<RegionCode, { id: string; country: string; zip: string }>> = {
+  US: { id: "EBAY_US", country: "US", zip: "64101" },
+  UK: { id: "EBAY_GB", country: "GB", zip: "B1 1AA" },
+  CA: { id: "EBAY_CA", country: "CA", zip: "M5V 2T6" },
+  AU: { id: "EBAY_AU", country: "AU", zip: "2000" },
+  EU: { id: "EBAY_DE", country: "DE", zip: "60311" },
+};
+
+/** The one Browse search for a (product, region): the direct import and the shared data layer ask exactly the same thing.
+ *  A part key (lib/partno.ts) is searched by brand + part number, and a title must carry both (ebayPick's `mustName`). */
+export interface EbaySearchSpec {
+  market: string;
+  q?: string;
+  gtin?: string;
+  filter: string;
+  ctx: string;
+  sort: "price";
+  limit: number;
+  mustName?: { brand: string; pn: string };
+}
+
+export function ebaySearchSpec(f: Pick<Product, "ean" | "brand">, region: RegionCode): EbaySearchSpec | null {
+  const m = EBAY_MARKET[region];
+  if (!m) return null;
+  const pn = partNoOf(f.ean);
+  return {
+    market: m.id,
+    ...(pn ? { q: `${f.brand} ${pn}` } : { gtin: f.ean }),
+    filter: `buyingOptions:{FIXED_PRICE},conditionIds:{1000},deliveryCountry:${m.country},priceCurrency:${REGION_BY_CODE[region].currency}`,
+    ctx: `country=${m.country},zip=${m.zip}`,
+    sort: "price",
+    limit: 25,
+    mustName: pn ? { brand: f.brand, pn } : undefined,
+  };
 }
