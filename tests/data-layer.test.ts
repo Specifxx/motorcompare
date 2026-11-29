@@ -37,6 +37,8 @@ test("tiers: home daily, popular every 3 days, rest weekly, empty searches one t
   assert.equal(layerTier({ tier: 1, score: 1 }, true), 2);
   assert.equal(layerTier({ tier: 2, score: 1 }, true), 3);
   assert.equal(layerTier({ tier: 2, score: 1 }, false), 4);
+  // Never searched: its own tier, not the empty-search delay.
+  assert.equal(layerTier({ tier: 0, score: 1 }, false, false), 1);
 });
 
 test("the layer's answer goes through this site's own ebayPick (part number in the title, local seller, postage stated)", () => {
@@ -75,7 +77,7 @@ test("shadow verdicts", () => {
   assert.equal(compareRows(row, null), "site-only");
 });
 
-test("direct stays the default and the rollback; layer mode makes the direct pass a no-op", () => {
+test("direct stays the default and the rollback; layer mode cuts the direct pass to a fallback budget", () => {
   const imp = fs.readFileSync("scripts/ebay-import.ts", "utf8");
   assert.match(imp, /\(process\.env\.EBAY_SOURCE \|\| "direct"\) === "layer"/);
   const dl = fs.readFileSync("scripts/data-layer.ts", "utf8");
@@ -92,7 +94,7 @@ test("layer mode falls back to the site's own keys when the layer is stale, fail
   assert.ok(!layerHealthy({ ok: false, at: "2026-12-01T05:20:00Z" }, now));
   assert.ok(!layerHealthy(null, now));
   const imp = fs.readFileSync("scripts/ebay-import.ts", "utf8");
-  assert.match(imp, /if \(layerHealthy\(st, Date\.now\(\)\)\) \{/);
+  assert.match(imp, /layerOk \? LAYER_FALLBACK_CALLS : Infinity/);
 });
 
 test("requests are packed per marketplace", () => {

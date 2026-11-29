@@ -9,7 +9,7 @@ import path from "node:path";
 import type { RegionCode } from "@/site";
 import { getProducts } from "@/lib/data";
 import { ebayPriority } from "@/lib/ebay-prio";
-import { layerHealthy } from "@/lib/data-layer";
+import { LAYER_FALLBACK_CALLS, layerHealthy } from "@/lib/data-layer";
 import { EBAY_MARKET as MARKET, EBAY_REGION_SHARE, ebayPick, ebayQuotaDay, ebaySearchSpec, planEbay, type EbayItem } from "@/lib/ebay";
 import { isFeatured } from "@/lib/featured";
 import { ACTIVE_REGIONS } from "@/lib/regions";
@@ -45,15 +45,12 @@ async function main() {
   const meta = read<Meta | null>("public/meta.json", null);
   // The rollback switch of the shared data layer pilot (DECISIONS.md, 2026-11-29): "layer" = this site's eBay rows come from
   // scripts/data-layer.ts and this pass makes no call; anything else (the default) = the direct pass below, as before.
-  // If the layer has not answered in 36 hours, this site falls back to its own keys: the layer is never a single point of failure.
-  if ((process.env.EBAY_SOURCE || "direct") === "layer") {
-    const st = read<{ at?: string; ok?: boolean } | null>("state/data-layer-status.json", null);
-    if (layerHealthy(st, Date.now())) {
-      console.log("eBay: EBAY_SOURCE=layer, rows come from the shared data layer (scripts/data-layer.ts); no direct calls.");
-      return;
-    }
-    console.log("eBay: the shared data layer has not answered for 36 hours; falling back to this site's own keys.");
-  }
+  // The shared data layer (scripts/data-layer.ts): in layer mode, while the layer is healthy, this pass spends only a small
+  // fallback budget on pairs the layer did not answer (their checked date is old); when it is not, the full budget on this
+  // site's own keys. The layer is never a single point of failure.
+  const layerMode = (process.env.EBAY_SOURCE || "direct") === "layer";
+  const layerOk = layerMode && layerHealthy(read<{ at?: string; ok?: boolean } | null>("state/data-layer-status.json", null), Date.now());
+  if (layerMode) console.log(layerOk ? `eBay: EBAY_SOURCE=layer and the layer is healthy: at most ${LAYER_FALLBACK_CALLS} fallback calls.` : "eBay: EBAY_SOURCE=layer but the layer is stale or thin: full budget on this site's own keys.");
   if (!process.env.EBAY_CLIENT_ID || !process.env.EBAY_CLIENT_SECRET) {
     console.log("eBay keys not set: skipping (no-op).");
     return;
@@ -62,7 +59,7 @@ async function main() {
   // BandaiCompare 1,000, Cyberpunk Compare 600, 100 spare): 3,300 calls a day, and EBAY_DAILY_CAP can only lower it.
   // (Until 2026-11-10 it rode Compare Empire's keyset at 600.)
   // A second run on the same quota day (a manual dispatch) gets only what is left.
-  const cap = Math.min(EBAY_MAX_DAILY_CALLS, Number(process.env.EBAY_DAILY_CAP || EBAY_MAX_DAILY_CALLS));
+  const cap = Math.min(EBAY_MAX_DAILY_CALLS, Number(process.env.EBAY_DAILY_CAP || EBAY_MAX_DAILY_CALLS), layerOk ? LAYER_FALLBACK_CALLS : Infinity);
   const qday = ebayQuotaDay();
   const spent = meta?.ebay?.qday === qday ? meta.ebay.qcalls ?? 0 : 0;
   const budget = Math.max(0, cap - spent);

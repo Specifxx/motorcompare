@@ -1,7 +1,8 @@
 // MotorCompare's side of Compare Empire's shared data layer (pure; tests/data-layer.test.ts; DECISIONS.md 2026-11-29).
 // The site publishes what it wants searched (data/data-layer/requests.json); the layer fetches each distinct search
 // once for every site and publishes eBay's answers; this site applies ITS OWN rules (ebayPick) to them.
-// EBAY_SOURCE: "direct" (default) = the old pass, the layer only shadowed; "layer" = rows come from here. Rollback = direct.
+// EBAY_SOURCE: "direct" (default) = the old pass, the layer only shadowed; "layer" = rows come from here, and the direct pass
+// spends only a small fallback budget on pairs the layer did not answer (all of its own budget when the layer is down). Rollback = direct.
 import type { RegionCode } from "@/site";
 import { ebayPick, ebaySearchSpec, type EbayItem, type EbayPrio } from "./ebay";
 import type { EbayPick, Product } from "./types";
@@ -12,9 +13,10 @@ export const LAYER_CACHE = "https://raw.githubusercontent.com/compare-empire/com
 export type LayerTier = 1 | 2 | 3 | 4;
 const LAYER_DAYS: Record<LayerTier, number> = { 1: 1, 2: 3, 3: 7, 4: 30 };
 
-/** Home-page pairs daily, popular/new every 3 days, the rest weekly; a pair whose last search found nothing waits one tier longer. */
-export function layerTier(p: EbayPrio, hasRow: boolean): LayerTier {
-  return Math.min(4, p.tier + 1 + (hasRow ? 0 : 1)) as LayerTier;
+/** Home-page pairs daily, popular/new every 3 days, the rest weekly; a pair whose last search found nothing waits one tier
+ *  longer (close to, not the same as, the direct pass's EBAY_EMPTY_RECHECK_DAYS 2/7/21). A pair never searched keeps its own tier. */
+export function layerTier(p: EbayPrio, hasRow: boolean, searched = true): LayerTier {
+  return Math.min(4, p.tier + 1 + (hasRow || !searched ? 0 : 1)) as LayerTier;
 }
 
 export interface LayerRequest {
@@ -91,7 +93,14 @@ export function compareRows(site: EbayPick | undefined, layer: EbayPick | null |
   return Math.abs(site.p - layer.p) <= site.p * 0.02 ? "close" : "differs";
 }
 
-/** Did the layer answer recently enough (36 hours) for this site to skip its own eBay calls? Anything else falls back. */
+/** In layer mode the direct pass still searches what the layer did not freshly answer, up to this many calls a day. */
+export const LAYER_FALLBACK_CALLS = 500;
+
+/** Share of a market's requested pairs the layer must have answered fresh for the layer to count as healthy. */
+export const LAYER_MIN_COVERAGE = 0.8;
+
+/** Did the layer answer recently enough (36 hours), and cover enough, for this site to cut its own eBay calls to the
+ *  fallback budget? Anything else falls back to the full budget on its own keys. */
 export function layerHealthy(st: { at?: string; ok?: boolean } | null, now: number): boolean {
   if (!st?.ok || !st.at) return false;
   const at = Date.parse(st.at);
