@@ -235,11 +235,13 @@ async function main() {
     // The shared data layer pilot (DECISIONS.md 2026-11-29): its daily run, and in layer mode whether the layer still answers.
     check("Shared data layer", () => {
       const f = path.join(DATA, "../state/data-layer-status.json");
-      if (!fs.existsSync(f)) return { status: "warn", detail: "no data layer run yet (data-layer.yml)" };
+      const live = process.env.EBAY_SOURCE === "layer";
+      // Parked (owner, 2026-11-29): with the switch on direct, nothing is expected to run.
+      if (!live) return { status: "ok", detail: "parked: eBay rows come from this site's own pass" };
+      if (!fs.existsSync(f)) return { status: "fail", detail: "layer mode, but the data layer has never run (data-layer.yml)" };
       const st = JSON.parse(fs.readFileSync(f, "utf8")) as { at?: string; ok?: boolean; coverage?: Record<string, number> };
       const age = st.at ? (Date.now() - Date.parse(st.at)) / 3_600_000 : Infinity;
       const cov = Object.entries(st.coverage ?? {}).map(([m, c]) => `${m} ${Math.round(c * 100)}%`).join(", ") || "no answers yet";
-      const live = process.env.EBAY_SOURCE === "layer";
       if (age > 48) return { status: live ? "fail" : "warn", detail: `data layer run ${age.toFixed(0)}h ago` };
       if (live && !st.ok) return { status: "warn", detail: `layer mode, but the layer covers too little (${cov}): the eBay pass falls back to its own keys` };
       return { status: "ok", detail: `${live ? "live" : "shadow"}; fresh answers: ${cov}` };
