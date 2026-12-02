@@ -124,6 +124,11 @@ export default function Home() {
               <span key={k}>{n > 0 && ", "}<Link prefetch={false} href={`/${k}`} className="font-semibold text-accent-deep">{CAT_BY_KEY[k].name.toLowerCase()}</Link></span>
             ))}. Every tile tells you where to read your part&apos;s code, so you never have to say which car you drive.
           </p>
+          <p className="mt-2 text-sm text-soft">
+            Compare prices first: <Link prefetch={false} href="/compare-car-parts-prices" className="font-semibold text-accent-deep">car parts</Link>,{" "}
+            <Link prefetch={false} href="/compare-engine-oil-prices" className="font-semibold text-accent-deep">engine oil</Link> and{" "}
+            <Link prefetch={false} href="/compare-car-battery-prices" className="font-semibold text-accent-deep">car batteries</Link>.
+          </p>
         </section>
 
         {REGIONS.map((r) => {
