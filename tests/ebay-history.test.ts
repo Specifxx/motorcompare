@@ -96,3 +96,13 @@ test("history records only changes and reads back by day", () => {
 test("sold-out everywhere records nothing", () => {
   assert.deepEqual(recordHistory({}, [P("k", { US: [{ ...offers[0], st: "out" }] })], "2026-10-01"), { k: {} });
 });
+
+test("a stale eBay pick keeps its last price, stamped with its last-checked day", () => {
+  const imp = fs.readFileSync(new URL("../scripts/ebay-import.ts", import.meta.url), "utf8");
+  assert.doesNotMatch(imp, /else delete entry\[region\]/);
+  assert.match(imp, /entry\[region\] = \{ \.\.\.pick, at: today \}/);
+  const types = fs.readFileSync(new URL("../src/lib/types.ts", import.meta.url), "utf8");
+  assert.match(types, /at\?: string;/);
+  const table = fs.readFileSync(new URL("../src/components/PriceTable.tsx", import.meta.url), "utf8");
+  assert.match(table, /checkedAt: ebay\.at/);
+});
