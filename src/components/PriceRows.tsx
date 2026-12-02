@@ -4,6 +4,8 @@
 import type { Offer } from "@/lib/types";
 import { OutLink } from "./OutLink";
 import { AMAZON_PRICE_DISCLAIMER, AmazonPrice } from "./AmazonPrice";
+import { LiveAgo } from "./LiveAgo";
+import { ago } from "@/lib/format";
 import { StoreVote } from "./StoreVote";
 import { CartAddButton } from "./cart/CartAddButton";
 import { BestTag } from "./BestTag";
@@ -50,6 +52,8 @@ export interface RowData {
   vote?: string;
   /** In-stock stores only: the cart list's line (components/cart, owner 2026-11-06). */
   cart?: { title: string; image: string | null; priceCents: number; currency: string };
+  /** This row's own last-checked time (an eBay pick's `at` day): the stock chip reads "In stock as of X" for the row's own age. */
+  checkedAt?: string;
 }
 
 export interface RowsData {
@@ -124,7 +128,7 @@ function Deals({ deal, dealLabel, offer }: Pick<RowData, "deal" | "dealLabel" | 
   );
 }
 
-function Row({ name, sub, price, status, href, paid, highlight = false, plainBest = false, bestHint = null, brand, check = false, internal = false, from = false, ship, live, checkout = false, deal, dealLabel, offer, event, vote, cart }: RowData) {
+function Row({ name, sub, price, status, href, paid, highlight = false, plainBest = false, bestHint = null, brand, check = false, internal = false, from = false, ship, live, checkout = false, deal, dealLabel, offer, event, vote, cart, checkedAt }: RowData) {
   const s = status ? STOCK[status] : null;
   return (
     <div
@@ -141,7 +145,17 @@ function Row({ name, sub, price, status, href, paid, highlight = false, plainBes
           {vote && <StoreVote url={vote} name={name} className="shrink-0 text-xs font-normal text-soft" />}
         </p>
         <p className="flex flex-wrap items-center gap-1.5 text-xs text-soft">
-          {s && <span className={`chip ${s.cls}`}>{s.label}</span>}
+          {s && (
+            <span className={`chip ${s.cls}`}>
+              {status === "in" && checkedAt ? (
+                <>
+                  In stock as of <LiveAgo iso={checkedAt} initial={ago(checkedAt)} />
+                </>
+              ) : (
+                s.label
+              )}
+            </span>
+          )}
           {plainBest && <BestTag hint={bestHint} />}
           {sub && <span className={highlight ? "font-semibold text-save" : ""}>{sub}</span>}
           {ship && <span>{ship}</span>}

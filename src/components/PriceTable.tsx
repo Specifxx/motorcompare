@@ -76,6 +76,8 @@ export function priceRows(f: Product, region: RegionCode, ebay?: EbayPick, place
       from: !!ebay,
       // A priced eBay row works like a store row (owner, 2026-11-06): in stock, thumbs and the cart list.
       status: ebay ? "in" : null,
+      // A stale pick's own last-checked day, so the row reads "In stock as of X" for its own age, not the site's.
+      ...(ebay?.at ? { checkedAt: ebay.at } : {}),
       href: ebayUrl,
       // Every price row has an Add to cart (owner, 2026-11-17): the search row's line opens this tagged link and says "See today's price".
       ...(ebay ? { vote: ebay.u } : {}),
