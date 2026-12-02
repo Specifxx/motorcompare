@@ -189,8 +189,7 @@ export function storeCount(f: Product): number {
 }
 
 /** The gap between the cheapest and the dearest orderable store in a region,
- *  as a share of the dearest: "save up to 31%". Only with 2+ orderable stores. */
-export function spreadIn(f: Product, region: RegionCode): number | null {
+ *  as a share of the dearest: "save up to 31%". Only with 2+ orderable stores. */export function spreadIn(f: Product, region: RegionCode): number | null {
   const orderable = (f.offers[region] ?? []).filter((o) => o.st !== "out");
   if (orderable.length < 2) return null;
   const lo = Math.min(...orderable.map((o) => o.p));
@@ -332,6 +331,30 @@ export function cheapestDelivered(f: Product, region: RegionCode): { offer: Offe
   const cheapest = orderable.reduce((a, b) => (b.p < a.p ? b : a));
   if (!best || best.offer.s === cheapest.s || known < 2) return null;
   return { ...best, known, of: orderable.length };
+}
+
+/**
+ * The cheapest in-stock offer by delivered total (mobile fixes, 2026-12-02, BUG-05: the table sorts by total incl. shipping, so the
+ * header and the BEST PRICE tag must name the same store the table puts first). DexCompare's rank rule (lib/shipping-rank.ts):
+ * in-stock rows with known delivery by price + delivery, then in-stock rows with unknown delivery in price order. Null when
+ * nothing is in stock. The item price is unchanged: only which store is cheapest moves.
+ */
+export function bestTotalIn(f: Product, region: RegionCode): Offer | null {
+  const orderable = (f.offers[region] ?? []).filter((o) => o.st !== "out");
+  if (!orderable.length) return null;
+  const ship = getShipping();
+  const known = orderable.filter((o) => deliveryFor(ship[o.s], o.p) != null);
+  if (known.length) {
+    known.sort((a, b) => a.p + deliveryFor(ship[a.s], a.p)! - (b.p + deliveryFor(ship[b.s], b.p)!));
+    return known[0];
+  }
+  return orderable.reduce((a, b) => (b.p < a.p ? b : a));
+}
+
+/** One in-stock offer's delivered total (price + delivery), or null when its delivery is unknown. */
+export function deliveredTotalOf(o: Offer, region: RegionCode): number | null {
+  const d = deliveryFor(getShipping()[o.s], o.p);
+  return d == null ? null : o.p + d;
 }
 
 // "Smells like" (lib/notes.ts, DECISIONS.md 2026-11-06): the notes stores list for each barcode.
