@@ -65,6 +65,10 @@ function pageUrls(): SitemapUrl[] {
   return [
     u("/", 1),
     ...CATEGORIES.filter((c) => catIndexable(c.key, catCounts()[c.key])).map((c) => u(`/${c.key}`, 0.9)),
+    // "Compare [thing] prices" landing pages (lib/compare-pages.ts): rebuilt from the day's prices, like /popular.
+    u("/compare-car-parts-prices", 0.9),
+    u("/compare-engine-oil-prices", 0.8),
+    u("/compare-car-battery-prices", 0.8),
     u("/popular", 0.8),
     u("/deals", 0.8),
     u("/is-this-a-good-price", 0.6),
