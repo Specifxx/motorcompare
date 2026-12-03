@@ -216,7 +216,7 @@ export function partCode(title: string, cat: CatKey): string | null {
       return g ? `${g[1]}W-${g[2]}` : null;
     }
     case "batteries":
-      return pick(/\b(NS40Z?L?|NS60L?S?|NS70L?|N50Z?L?|N70Z{0,2}L?|N100|DIN\s?\d{2,3}[A-Z]{0,3}|MF\d{2,3}[A-Z]?|\d{2,3}D\d{2}[LR])\b/);
+      return pick(/\b(NS40Z?L?|NS60L?S?|NS70L?|N50Z{0,2}L?|N70Z{0,2}L?|N100|DIN\s?\d{2,3}[A-Z]{0,3}|MF\d{2,3}[A-Z]?|\d{2,3}D\d{2}[LR])\b/);
     case "globes":
       return pick(/\b(H1|H3|H4|H7|H8|H9|H11|H13|H16|HB3|HB4|HIR2|9003|9004|9005|9006|9007|9012|D1S|D2S|D3S|D4S|T10|W5W|T20|W21W|P21W|PY21W)\b/);
     case "wipers": {
