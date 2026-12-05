@@ -57,7 +57,7 @@ owner says it is urgent, and say so. `claude/*` and `ccr-*` branches never deplo
 
 - Affiliate tags are added at build (`src/lib/affiliate.ts`): `motor-au-<placement>-<ean>` in EPN `customid` and
   Amazon `ascsubtag`; stores get `utm_source=<SITE.domain>`.
-- Paid rows sit in a product's price table, above the stores, labelled "Ad"/"Paid link", rel sponsored, never a
+- Paid rows sit at the top of a product's price table as ordinary price rows, the same size, price and button as a store row (2026-12-05: no coloured or larger pinned rows; only the Best price tag and a small "Ad"/"Paid link" tag), rel sponsored, never a
   store, never "the cheapest"; commission never decides order. eBay (EPN campaign 5339155912, hard-coded), Amazon AU
   (tag `compareempire-22`, hard-coded), and the chains in `PARTNERS`: Supercheap Auto (Commission Factory, once
   `AFF_SUPERCHEAP` holds the tracking template), Repco and Sparesbox, all shown now as plain unpaid search links.
