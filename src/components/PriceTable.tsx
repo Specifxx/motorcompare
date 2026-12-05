@@ -1,5 +1,5 @@
 // One region's price table. Stores are in delivered-total order (cheapest first, orderable first), each with what delivery costs
-// when its weekly quote is known (lib/shipping.ts); eBay, Amazon and the paid partner rows sit in a labelled "Sponsored" section
+// when its weekly quote is known (lib/shipping.ts); eBay, Amazon and the paid partner rows sit at the top as ordinary rows (owner, 2026-12-05)
 // below the stores (mobile fixes, 2026-12-02, BUG-02), drawn like a store row, except the cheapest row of all, marketplace or
 // store, which leads the list with the BEST PRICE tag. Paid rows are never counted as a store; a marketplace row is the best price
 // only when it beats the cheapest store's delivered total (and not by more than 25%).
@@ -43,7 +43,7 @@ const BEST_MAX_UNDER_STORES = 0.75;
 
 /** One region's rows: the cheapest store first by delivered total, then the
  *  stores in total order, then the paid marketplace rows in a labelled
- *  "Sponsored" section (mobile fixes, 2026-12-02, BUG-02/05: the list used to
+ *  "Sponsored" section (mobile fixes, 2026-12-02, BUG-02/05; since 2026-12-05 they sit at the top as ordinary rows: the list used to
  *  open with eBay, Amazon and the paid rows, and sorted by the item price
  *  while showing it, so it read out of order). Plain data, so the quick view
  *  (/q/<slug>) draws the same rows as the product page. */
@@ -216,8 +216,8 @@ export function priceRows(f: Product, region: RegionCode, ebay?: EbayPick, place
         event: { source: "amazon", region, placement: "check_amazon", ean: f.ean },
       });
   }
-  // The presentation order is the rows' own (PriceRows.tsx, BUG-02): cheapest store first, paid marketplace rows in a labelled
-  // "Sponsored" section below the stores. orderRows still groups the rows (lib/row-order.ts), PriceRows draws them.
+  // The presentation order is the rows' own (PriceRows.tsx): paid marketplace rows at the top as ordinary rows, then the stores.
+  // orderRows still groups the rows (lib/row-order.ts), PriceRows draws them.
   return { ...orderRows(pinned, stores), overseas, overseasTo: r.name };
 }
 

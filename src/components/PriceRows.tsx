@@ -1,9 +1,8 @@
 // The rows of a price table, shared by the product page and the quick view.
 //
-// Order (mobile fixes, 2026-12-02, BUG-02/05): the cheapest row first, then the stores in delivered-total order, then the
-// paid marketplace rows (eBay, Amazon, partner feeds) in a clearly labelled "Sponsored" section below the cheapest stores.
-// The one exception is the cheapest row of all: when a marketplace row beats every store's delivered total it leads the list
-// with the BEST PRICE tag, and the header names it too. Paid rows are never counted as a store.
+// Order (owner, 2026-12-05): the paid marketplace rows (eBay, Amazon, partner feeds) sit at the TOP as ordinary price rows,
+// then the stores in delivered-total order. Paid rows look exactly like store rows; the only extras are the BEST PRICE tag on
+// the cheapest row of all and a small "Ad · Paid link" tag. Paid rows are never counted as a store. No coloured or larger rows.
 import type { Offer } from "@/lib/types";
 import { OutLink } from "./OutLink";
 import { AMAZON_PRICE_DISCLAIMER, AmazonPrice } from "./AmazonPrice";
@@ -38,11 +37,11 @@ export interface RowData {
   bestTag?: boolean;
   /** The tag's "i" hint (lib/best-tag.ts), only when the list has an eBay row. */
   bestHint?: string | null;
-  /** A paid marketplace or partner row: drawn in the "Sponsored" section below the stores, never ranked with them. */
+  /** A paid marketplace or partner row: drawn at the top as an ordinary price row, never ranked with the stores. */
   sponsored?: boolean;
   /** eBay and Amazon: pinned first (owner, 2026-10-30), drawn exactly like a store row (owner, 2026-11-01). */
   brand?: "ebay" | "amazon";
-  /** eBay or Amazon with no price to show: an "Also check on …" search row, tinted to stand out (owner, 2026-11-06). */
+  /** eBay or Amazon with no price to show: an "Also check on …" search row, drawn like any other row (owner, 2026-11-06). */
   check?: boolean;
   /** A link to our own page (the quick view's Amazon row): same tab, never an outbound click. */
   internal?: boolean;
@@ -83,7 +82,7 @@ function byTotal(a: RowData, b: RowData): number {
   return rank(a) - rank(b) || (a.totalCents ?? a.cart?.priceCents ?? Infinity) - (b.totalCents ?? b.cart?.priceCents ?? Infinity);
 }
 
-export function PriceRows({ pinned, overseas = [], overseasTo, stores, large = false }: RowsData & { large?: boolean }) {
+export function PriceRows({ pinned, overseas = [], overseasTo, stores }: RowsData) {
   // orderRows (lib/row-order.ts) groups the affiliated in-stock stores with the pinned rows; here they rank with the stores again.
   const storeRows = [...stores, ...pinned.filter((r) => !r.sponsored)].sort(byTotal);
   const sponsored = pinned.filter((r) => r.sponsored);
@@ -99,7 +98,7 @@ export function PriceRows({ pinned, overseas = [], overseasTo, stores, large = f
       <ol data-reveal="stagger" className="space-y-2">
         {[...(first ? [first] : []), ...sponsoredRest, ...overseas.map((r) => ({ ...r, cart: undefined }))].map((r, i) => (
           <li key={`top-${i}-${r.event.source}`}>
-            <Row {...r} large={large} />
+            <Row {...r} />
           </li>
         ))}
         {storeRows.map((r) => (
@@ -134,7 +133,7 @@ function Deals({ deal, dealLabel, offer }: Pick<RowData, "deal" | "dealLabel" | 
   );
 }
 
-function Row({ name, sub, price, total, checkedAt, status, href, paid, highlight = false, plainBest = false, bestTag = false, bestHint = null, brand, check = false, internal = false, from = false, ship, live, checkout = false, deal, dealLabel, offer, event, vote, cart, large = false }: RowData & { large?: boolean }) {
+function Row({ name, sub, price, total, checkedAt, status, href, paid, highlight = false, plainBest = false, bestTag = false, bestHint = null, brand, check = false, internal = false, from = false, ship, live, checkout = false, deal, dealLabel, offer, event, vote, cart }: RowData) {
   const s = status ? STOCK[status] : null;
   // BUG-08: stock is always "as of" a check, never a bare "In stock". The server's text is corrected in the browser (LiveAgo).
   const stockLabel = s && status === "in" && checkedAt ? (
@@ -182,7 +181,7 @@ function Row({ name, sub, price, total, checkedAt, status, href, paid, highlight
       </div>
       {price && live && <AmazonPrice price={price} at={live.at} timeZone={live.timeZone} zoneLabel={live.zoneLabel} />}
       {price && !live && (
-        <span className={`text-lg font-semibold tabular-nums ${highlight ? "text-accent-deep" : ""} ${large ? "text-xl" : ""}`}>
+        <span className={`text-lg font-semibold tabular-nums ${highlight ? "text-accent-deep" : ""}`}>
           {total && total !== price ? (
             <>
               <span className="block text-right">{total}</span>
@@ -210,8 +209,8 @@ function Row({ name, sub, price, total, checkedAt, status, href, paid, highlight
           event={event}
           title={checkout ? `Opens ${name}'s checkout with this item` : undefined}
           className={`btn-pop shrink-0 px-4 py-1.5 ${
-            // BUG-02: the Amazon row takes the same button style as every other row: no more amber standout with no price.
-            brand || highlight ? "btn-buy" : "border border-line bg-card text-ink hover:border-soft"
+            // Owner, 2026-12-05: a paid row takes the same button as a store row (only the Best price row is highlighted).
+            highlight ? "btn-buy" : "border border-line bg-card text-ink hover:border-soft"
           }`}
         >
           {buttonLabel}
