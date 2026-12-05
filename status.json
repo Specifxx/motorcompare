@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "site": "motorcompare.app",
+ "at": "2026-12-05T08:30:24.366Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "warn",
+   "detail": "SITE_URL repository variable not set: live checks skipped"
+  },
+  {
+   "name": "Search index",
+   "status": "warn",
+   "detail": "SITE_URL not set"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "107.9h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "swd: https://swd.com.au/products.json?limit=250&page=1&country=AU: HTTP 401 Unauthorized; s4wdpartshop: https://4wdpartshop.com.au/wp-json/wc/store/v1/products?per_page=100&page=1: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"te; akracing: https://akracing.com.au/wp-json/wc/store/v1/products?per_page=100&page=1: HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/; brakesg: https://brakesg.com/robots.txt: fetch failed"
+  },
+  {
+   "name": "Catalogue",
+   "status": "ok",
+   "detail": "41690 products"
+  },
+  {
+   "name": "Data size",
+   "status": "warn",
+   "detail": "products.json is 27.6 MB: builds slow down; trim fields in src/lib/products-file.ts before raising minStoresPerRegion"
+  },
+  {
+   "name": "Ratings and reviews",
+   "status": "ok",
+   "detail": "0 products rated"
+  },
+  {
+   "name": "Link audit",
+   "status": "ok",
+   "detail": "15402 links checked, 899 found wrong (5.8%), last run 11h ago"
+  },
+  {
+   "name": "Delivery quotes",
+   "status": "ok",
+   "detail": "175 of 201 stores quoted"
+  },
+  {
+   "name": "Store deals",
+   "status": "ok",
+   "detail": "146 of 201 stores checked; 1 run multi-buys or gifts on 66 products"
+  },
+  {
+   "name": "Page readers",
+   "status": "ok",
+   "detail": "no page stores"
+  },
+  {
+   "name": "Partner feeds",
+   "status": "ok",
+   "detail": "no partner feed set up yet "
+  },
+  {
+   "name": "Amazon ASINs",
+   "status": "warn",
+   "detail": "Amazon ASIN finder last ran over two days ago for US, UK, CA, EU, AU: check the Import prices workflow. US 0 ASINs (23958 waiting); UK 0 ASINs (855 waiting); CA 0 ASINs (4723 waiting); EU 0 ASINs (0 waiting); AU 0 ASINs (17340 waiting)"
+  },
+  {
+   "name": "Shared data layer",
+   "status": "ok",
+   "detail": "parked: eBay rows come from this site's own pass"
+  },
+  {
+   "name": "eBay listings",
+   "status": "ok",
+   "detail": "3300/3300 calls on 2026-11-30"
+  }
+ ]
+}
