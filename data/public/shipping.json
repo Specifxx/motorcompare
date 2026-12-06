@@ -1,6 +1,6 @@
 {
  "3wliners": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1000,
   "freeFrom": 9200,
@@ -8,7 +8,7 @@
   "maxTested": 12800
  },
  "4runnerlifestyle": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1499,
   "freeFrom": null,
@@ -16,7 +16,7 @@
   "maxTested": 25200
  },
  "717supply": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 699,
   "freeFrom": null,
@@ -24,7 +24,7 @@
   "maxTested": 26699
  },
  "adamspolishes": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 900,
   "freeFrom": 12768,
@@ -32,7 +32,7 @@
   "maxTested": 12768
  },
  "aeroflowdynamics": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1500,
@@ -40,31 +40,31 @@
   "maxTested": 1500
  },
  "alpharexusa": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 1020,
+  "freeFrom": 1200,
   "paidAt": 0,
-  "maxTested": 1020
+  "maxTested": 1200
  },
  "altiq": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 539,
-  "freeFrom": 6720,
-  "paidAt": 6923,
-  "maxTested": 10752
+  "fee": 534,
+  "freeFrom": 6860,
+  "paidAt": 7051,
+  "maxTested": 10976
  },
  "amotopart": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 40988,
+  "freeFrom": 1377,
   "paidAt": 0,
-  "maxTested": 40988
+  "maxTested": 1377
  },
  "amtuning": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Toronto",
   "fee": 2800,
   "freeFrom": null,
@@ -72,7 +72,7 @@
   "maxTested": 25200
  },
  "ancel": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1999,
@@ -80,7 +80,7 @@
   "maxTested": 1999
  },
  "ausgo4wd": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 5669,
@@ -88,7 +88,7 @@
   "maxTested": 5669
  },
  "australiaspeed": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 2717,
   "freeFrom": null,
@@ -96,7 +96,7 @@
   "maxTested": 27992
  },
  "autocave": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1095,
   "freeFrom": null,
@@ -104,7 +104,7 @@
   "maxTested": 27375
  },
  "autofiber": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1209,
   "freeFrom": 10455,
@@ -112,31 +112,31 @@
   "maxTested": 10455
  },
  "autoglanz": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 495,
-  "freeFrom": 5168,
-  "paidAt": 4864,
-  "maxTested": 9728
+  "freeFrom": 5120,
+  "paidAt": 4800,
+  "maxTested": 5120
  },
  "autolines": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 2033,
+  "freeFrom": 2014,
   "paidAt": 0,
-  "maxTested": 2033
+  "maxTested": 2014
  },
  "automegastore": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1393,
   "freeFrom": null,
-  "paidAt": 25087,
-  "maxTested": 25087
+  "paidAt": 25333,
+  "maxTested": 25333
  },
  "autopainthq": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 10495,
@@ -144,7 +144,7 @@
   "maxTested": 10495
  },
  "autopartsguys": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1200,
   "freeFrom": null,
@@ -152,7 +152,7 @@
   "maxTested": 25200
  },
  "autopartstoys": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 27999,
@@ -160,31 +160,31 @@
   "maxTested": 27999
  },
  "autorimshop": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 12499,
+  "freeFrom": 16698,
   "paidAt": 0,
-  "maxTested": 12499
+  "maxTested": 16698
  },
  "auxbeam": {
-  "at": "2026-11-29",
-  "to": "New York",
-  "fee": 500,
-  "freeFrom": 2998,
-  "paidAt": 1499,
-  "maxTested": 2998
- },
- "auxito": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 640,
+  "freeFrom": 1999,
   "paidAt": 0,
-  "maxTested": 640
+  "maxTested": 1999
+ },
+ "auxito": {
+  "at": "2026-12-06",
+  "to": "New York",
+  "fee": 0,
+  "freeFrom": 799,
+  "paidAt": 0,
+  "maxTested": 799
  },
  "batteryclerk": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 841,
   "freeFrom": 10792,
@@ -192,7 +192,7 @@
   "maxTested": 10792
  },
  "batteryspecialists": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1300,
   "freeFrom": null,
@@ -200,15 +200,15 @@
   "maxTested": 26692
  },
  "batterytender": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 995,
-  "freeFrom": 10137,
-  "paidAt": 10456,
-  "maxTested": 10812
+  "freeFrom": 10335,
+  "paidAt": 10535,
+  "maxTested": 12720
  },
  "batterywholesale": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 2297,
   "freeFrom": null,
@@ -224,7 +224,7 @@
   "maxTested": 25200
  },
  "bayoptiks": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 3495,
@@ -232,7 +232,7 @@
   "maxTested": 3495
  },
  "bcracing": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1272,
   "freeFrom": null,
@@ -240,7 +240,7 @@
   "maxTested": 54900
  },
  "bebuyby": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 299,
   "freeFrom": 4000,
@@ -256,7 +256,7 @@
   "maxTested": 26740
  },
  "bmptuning": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1499,
   "freeFrom": 10800,
@@ -264,7 +264,7 @@
   "maxTested": 19200
  },
  "boostautoparts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 895,
   "freeFrom": null,
@@ -272,15 +272,15 @@
   "maxTested": 25200
  },
  "brettstruck": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1559,
+  "fee": 1562,
   "freeFrom": null,
   "paidAt": 25116,
   "maxTested": 25116
  },
  "bulbamerica": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1118,
   "freeFrom": 10374,
@@ -288,7 +288,7 @@
   "maxTested": 12768
  },
  "burgertuning": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 700,
   "freeFrom": null,
@@ -304,7 +304,7 @@
   "maxTested": 3299
  },
  "caliraisedled": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 299,
   "freeFrom": null,
@@ -312,7 +312,7 @@
   "maxTested": 25974
  },
  "camdenvalley4x4": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 2525,
   "freeFrom": null,
@@ -320,12 +320,12 @@
   "maxTested": 25130
  },
  "campervanbuilders": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1000,
-  "freeFrom": 10210,
-  "paidAt": 9690,
-  "maxTested": 10210
+  "freeFrom": 10530,
+  "paidAt": 10945,
+  "maxTested": 18720
  },
  "campingaustralia": {
   "at": "2026-11-29",
@@ -336,31 +336,31 @@
   "maxTested": 25800
  },
  "carandtruckremotes": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 595,
-  "freeFrom": 7079,
-  "paidAt": 4832,
-  "maxTested": 7079
+  "freeFrom": 6632,
+  "paidAt": 2195,
+  "maxTested": 6632
  },
  "carcareproducts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 927,
-  "freeFrom": 15162,
-  "paidAt": 14763,
-  "maxTested": 25137
+  "freeFrom": 15469,
+  "paidAt": 14970,
+  "maxTested": 15968
  },
  "carlightbulb": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 0,
-  "freeFrom": 537,
+  "freeFrom": 745,
   "paidAt": 0,
-  "maxTested": 537
+  "maxTested": 745
  },
  "carmats": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 299,
   "freeFrom": 5995,
@@ -368,7 +368,7 @@
   "maxTested": 9592
  },
  "carsupplieswarehouse": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1586,
   "freeFrom": null,
@@ -384,7 +384,7 @@
   "maxTested": 8690
  },
  "chemicalguys": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 500,
   "freeFrom": 7787,
@@ -392,7 +392,7 @@
   "maxTested": 9584
  },
  "cleanaworx": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 857,
   "freeFrom": null,
@@ -400,23 +400,23 @@
   "maxTested": 25488
  },
  "clickableautomotive": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 800,
   "freeFrom": null,
-  "paidAt": 25200,
-  "maxTested": 25200
+  "paidAt": 25800,
+  "maxTested": 25800
  },
  "clutchdirect": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 2711,
+  "fee": 2350,
   "freeFrom": null,
-  "paidAt": 27458,
-  "maxTested": 27458
+  "paidAt": 31906,
+  "maxTested": 31906
  },
  "darwinproaero": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 3000,
@@ -424,15 +424,15 @@
   "maxTested": 3000
  },
  "dcjapautomotive": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1500,
-  "freeFrom": 22360,
-  "paidAt": 19565,
-  "maxTested": 22360
+  "freeFrom": 21592,
+  "paidAt": 18893,
+  "maxTested": 21592
  },
  "deaperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1000,
   "freeFrom": null,
@@ -440,12 +440,12 @@
   "maxTested": 26400
  },
  "deatschwerks": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1500,
-  "freeFrom": 9945,
-  "paidAt": 11190,
-  "maxTested": 16320
+  "freeFrom": 10075,
+  "paidAt": 11250,
+  "maxTested": 11250
  },
  "demonproparts": {
   "at": "2026-11-15",
@@ -456,12 +456,12 @@
   "maxTested": 25600
  },
  "dencodiesel": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 913,
-  "freeFrom": 11775,
+  "freeFrom": 10710,
   "paidAt": 8520,
-  "maxTested": 11775
+  "maxTested": 10710
  },
  "detailcentral": {
   "at": "2026-11-29",
@@ -472,23 +472,23 @@
   "maxTested": 25095
  },
  "detailingshed": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1004,
+  "fee": 1008,
   "freeFrom": 15010,
   "paidAt": 14615,
   "maxTested": 19750
  },
  "detailstore": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1833,
-  "freeFrom": 15085,
-  "paidAt": 14654,
-  "maxTested": 25429
+  "freeFrom": 15190,
+  "paidAt": 14700,
+  "maxTested": 15680
  },
  "diyautotune": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1621,
   "freeFrom": null,
@@ -496,7 +496,7 @@
   "maxTested": 25137
  },
  "dubsandtires": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 699,
@@ -504,7 +504,7 @@
   "maxTested": 699
  },
  "dv8offroad": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1799,
@@ -520,23 +520,23 @@
   "maxTested": 25200
  },
  "elevateauto": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 2600,
   "freeFrom": null,
-  "paidAt": 25110,
-  "maxTested": 25110
+  "paidAt": 25200,
+  "maxTested": 25200
  },
  "eliteautogear": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 3490,
+  "freeFrom": 3400,
   "paidAt": 0,
-  "maxTested": 3490
+  "maxTested": 3400
  },
  "elitetruck": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 2690,
   "freeFrom": null,
@@ -544,15 +544,15 @@
   "maxTested": 26850
  },
  "empireperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 700,
   "freeFrom": null,
-  "paidAt": 25180,
-  "maxTested": 25180
+  "paidAt": 25700,
+  "maxTested": 25700
  },
  "enerdrive": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 600,
@@ -560,7 +560,7 @@
   "maxTested": 600
  },
  "energyeco": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1999,
   "freeFrom": null,
@@ -576,7 +576,7 @@
   "maxTested": 25245
  },
  "extremeonlinestore": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1998,
@@ -584,7 +584,7 @@
   "maxTested": 1998
  },
  "f150leds": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 945,
   "freeFrom": 15500,
@@ -592,7 +592,7 @@
   "maxTested": 15500
  },
  "frankiesautoelectrics": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1595,
   "freeFrom": null,
@@ -600,7 +600,7 @@
   "maxTested": 25200
  },
  "fuelinjectorclinic": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 800,
@@ -608,28 +608,28 @@
   "maxTested": 800
  },
  "gktech": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 974,
-  "freeFrom": 25160,
-  "paidAt": 24820,
-  "maxTested": 25160
+  "fee": 880,
+  "freeFrom": 25200,
+  "paidAt": 24900,
+  "maxTested": 25200
  },
  "goind": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1176,
+  "fee": 1180,
   "freeFrom": null,
   "paidAt": 25608,
   "maxTested": 25608
  },
  "golebysparts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1795,
   "freeFrom": null,
-  "paidAt": 25195,
-  "maxTested": 25195
+  "paidAt": 25245,
+  "maxTested": 25245
  },
  "greddy": {
   "at": "2026-11-22",
@@ -640,7 +640,7 @@
   "maxTested": 25219
  },
  "homeof12voltonline": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1200,
   "freeFrom": null,
@@ -648,7 +648,7 @@
   "maxTested": 25200
  },
  "hybridracing": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1840,
   "freeFrom": null,
@@ -656,20 +656,20 @@
   "maxTested": 25030
  },
  "iilumo": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 932,
-  "freeFrom": 15040,
-  "paidAt": 14720,
-  "maxTested": 17280
+  "freeFrom": 15600,
+  "paidAt": 12800,
+  "maxTested": 15600
  },
  "importimageracing": {
-  "at": "2026-11-22",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 599,
   "freeFrom": null,
-  "paidAt": 25200,
-  "maxTested": 25200
+  "paidAt": 26220,
+  "maxTested": 26220
  },
  "inddistribution": {
   "at": "2026-11-29",
@@ -680,7 +680,7 @@
   "maxTested": 25300
  },
  "issautomotive": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1000,
   "freeFrom": 8365,
@@ -688,15 +688,15 @@
   "maxTested": 9560
  },
  "itechworld": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1061,
+  "fee": 1064,
   "freeFrom": null,
-  "paidAt": 25270,
-  "maxTested": 25270
+  "paidAt": 25000,
+  "maxTested": 25000
  },
  "jaydeeautocables": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 725,
   "freeFrom": null,
@@ -704,23 +704,23 @@
   "maxTested": 25160
  },
  "jdcustomsusa": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1195,
-  "freeFrom": 25564,
-  "paidAt": 24402,
-  "maxTested": 25564
+  "freeFrom": 25530,
+  "paidAt": 24420,
+  "maxTested": 25530
  },
  "jhpusa": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 3120,
+  "fee": 3108,
   "freeFrom": null,
   "paidAt": 25245,
   "maxTested": 25245
  },
  "jtmauto": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1500,
   "freeFrom": null,
@@ -728,7 +728,7 @@
   "maxTested": 27993
  },
  "justjap": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 700,
   "freeFrom": null,
@@ -736,23 +736,23 @@
   "maxTested": 25200
  },
  "kickassproducts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1037,
+  "fee": 1376,
   "freeFrom": null,
-  "paidAt": 25437,
-  "maxTested": 25437
+  "paidAt": 25608,
+  "maxTested": 25608
  },
  "kiesmotorsports": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 1439,
+  "fee": 1431,
   "freeFrom": null,
-  "paidAt": 25000,
-  "maxTested": 25000
+  "paidAt": 25201,
+  "maxTested": 25201
  },
  "kimblade": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 900,
   "freeFrom": null,
@@ -760,15 +760,15 @@
   "maxTested": 25000
  },
  "kooksheaders": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1780,
   "freeFrom": null,
-  "paidAt": 25404,
-  "maxTested": 25404
+  "paidAt": 25162,
+  "maxTested": 25162
  },
  "kspmotor": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 999,
@@ -776,7 +776,7 @@
   "maxTested": 999
  },
  "lamspeedracing": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1100,
   "freeFrom": null,
@@ -784,7 +784,7 @@
   "maxTested": 25100
  },
  "lasfit": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 999,
@@ -800,7 +800,7 @@
   "maxTested": 11730
  },
  "lowbrowcustoms": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1100,
   "freeFrom": 10000,
@@ -808,7 +808,7 @@
   "maxTested": 12800
  },
  "mactools": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 999,
   "freeFrom": 9975,
@@ -816,15 +816,15 @@
   "maxTested": 12768
  },
  "maperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1917,
-  "freeFrom": 15120,
-  "paidAt": 14400,
-  "maxTested": 23040
+  "freeFrom": 15264,
+  "paidAt": 14628,
+  "maxTested": 20352
  },
  "marsperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 5999,
@@ -832,7 +832,7 @@
   "maxTested": 5999
  },
  "mcc4x4": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 700,
   "freeFrom": null,
@@ -840,15 +840,15 @@
   "maxTested": 27900
  },
  "midwestbimmersupply": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1595,
   "freeFrom": null,
-  "paidAt": 25795,
-  "maxTested": 25795
+  "paidAt": 25595,
+  "maxTested": 25595
  },
  "mizumoauto": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 2399,
@@ -864,7 +864,7 @@
   "maxTested": 27000
  },
  "modernperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 932,
   "freeFrom": null,
@@ -872,7 +872,7 @@
   "maxTested": 25137
  },
  "moorabbinbatteries": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 1900,
@@ -880,28 +880,28 @@
   "maxTested": 1900
  },
  "morepowertuning": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 2664,
+  "fee": 2654,
   "freeFrom": null,
-  "paidAt": 26873,
-  "maxTested": 26873
+  "paidAt": 27445,
+  "maxTested": 27445
  },
  "motionraceworks": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 899,
-  "freeFrom": 25200,
-  "paidAt": 24800,
-  "maxTested": 25200
+  "fee": 1399,
+  "freeFrom": 24950,
+  "paidAt": 24451,
+  "maxTested": 25449
  },
  "motoquipe": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1300,
   "freeFrom": null,
-  "paidAt": 26600,
-  "maxTested": 26600
+  "paidAt": 26000,
+  "maxTested": 26000
  },
  "mountunestore": {
   "at": "2026-11-22",
@@ -912,7 +912,7 @@
   "maxTested": 25066
  },
  "mucoff": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 350,
   "freeFrom": 3000,
@@ -928,15 +928,15 @@
   "maxTested": 14968
  },
  "mytuff4x4": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 3500,
   "freeFrom": null,
-  "paidAt": 29800,
-  "maxTested": 29800
+  "paidAt": 27900,
+  "maxTested": 27900
  },
  "narva": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1299,
   "freeFrom": 20900,
@@ -944,15 +944,15 @@
   "maxTested": 24700
  },
  "neveraauto": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 7199,
+  "freeFrom": 8999,
   "paidAt": 0,
-  "maxTested": 7199
+  "maxTested": 8999
  },
  "nvx": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 700,
   "freeFrom": 5489,
@@ -960,7 +960,7 @@
   "maxTested": 6986
  },
  "outbax": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 1700,
@@ -968,7 +968,7 @@
   "maxTested": 1700
  },
  "paintnship": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 37700,
@@ -1000,31 +1000,31 @@
   "maxTested": 25000
  },
  "partsology": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1799,
   "freeFrom": null,
-  "paidAt": 107299,
-  "maxTested": 107299
+  "paidAt": 28191,
+  "maxTested": 28191
  },
  "performancebyie": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 599,
   "freeFrom": null,
-  "paidAt": 25160,
-  "maxTested": 25160
+  "paidAt": 25137,
+  "maxTested": 25137
  },
  "performancewarehouse": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 935,
+  "freeFrom": 990,
   "paidAt": 0,
-  "maxTested": 935
+  "maxTested": 990
  },
  "perthdiesel": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 2500,
   "freeFrom": null,
@@ -1040,23 +1040,23 @@
   "maxTested": 15468
  },
  "platinumracingproducts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1300,
   "freeFrom": null,
-  "paidAt": 25600,
-  "maxTested": 25600
+  "paidAt": 25308,
+  "maxTested": 25308
  },
  "polishedbliss": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 595,
-  "freeFrom": 7620,
-  "paidAt": 7300,
-  "maxTested": 8260
+  "freeFrom": 7640,
+  "paidAt": 7320,
+  "maxTested": 7960
  },
  "powerfuluk": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 0,
   "freeFrom": 583,
@@ -1064,12 +1064,12 @@
   "maxTested": 583
  },
  "ppdperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 1600,
+  "fee": 2600,
   "freeFrom": null,
-  "paidAt": 25200,
-  "maxTested": 25200
+  "paidAt": 32700,
+  "maxTested": 32700
  },
  "ppepower": {
   "at": "2026-11-22",
@@ -1080,7 +1080,7 @@
   "maxTested": 19950
  },
  "premiumdiagnostics": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 3800,
@@ -1088,28 +1088,28 @@
   "maxTested": 3800
  },
  "prlmotorsports": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 1410,
-  "freeFrom": 20145,
-  "paidAt": 19890,
-  "maxTested": 23715
+  "fee": 1896,
+  "freeFrom": 20100,
+  "paidAt": 19800,
+  "maxTested": 25200
  },
  "prospeedracing": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1100,
   "freeFrom": null,
-  "paidAt": 25280,
-  "maxTested": 25280
+  "paidAt": 25200,
+  "maxTested": 25200
  },
  "r44performance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 588,
   "freeFrom": null,
-  "paidAt": 26774,
-  "maxTested": 26774
+  "paidAt": 25224,
+  "maxTested": 25224
  },
  "rallysportdirect": {
   "at": "2026-11-29",
@@ -1120,7 +1120,7 @@
   "maxTested": 28000
  },
  "rampedup4x4": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 2500,
   "freeFrom": null,
@@ -1128,7 +1128,7 @@
   "maxTested": 34008
  },
  "retromanufacturing": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 2479,
   "freeFrom": null,
@@ -1136,7 +1136,7 @@
   "maxTested": 25148
  },
  "rgbhalokits": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1200,
   "freeFrom": 16200,
@@ -1152,7 +1152,7 @@
   "maxTested": 25500
  },
  "s1320motorsports": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1400,
   "freeFrom": null,
@@ -1160,15 +1160,15 @@
   "maxTested": 25100
  },
  "savagetech": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1500,
   "freeFrom": null,
-  "paidAt": 25500,
-  "maxTested": 25500
+  "paidAt": 25200,
+  "maxTested": 25200
  },
  "sbfilters": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1000,
@@ -1176,15 +1176,15 @@
   "maxTested": 1000
  },
  "sdhqoffroad": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 1450,
+  "fee": 900,
   "freeFrom": null,
-  "paidAt": 25130,
-  "maxTested": 25130
+  "paidAt": 25245,
+  "maxTested": 25245
  },
  "shiftymods": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1995,
   "freeFrom": null,
@@ -1192,28 +1192,28 @@
   "maxTested": 25081
  },
  "slrspeed": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
-  "fee": 0,
-  "freeFrom": 1499,
-  "paidAt": 0,
-  "maxTested": 1499
+  "fee": 760,
+  "freeFrom": 6965,
+  "paidAt": 5970,
+  "maxTested": 7960
  },
  "sonax": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 1499,
-  "freeFrom": 16907,
-  "paidAt": 12707,
-  "maxTested": 16907
+  "freeFrom": 21147,
+  "paidAt": 15267,
+  "maxTested": 21147
  },
  "spectr": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
-  "fee": 671,
-  "freeFrom": 7733,
-  "paidAt": 7183,
-  "maxTested": 7733
+  "fee": 665,
+  "freeFrom": 7657,
+  "paidAt": 7113,
+  "maxTested": 7657
  },
  "speedzoneweb": {
   "at": "2026-11-29",
@@ -1224,7 +1224,7 @@
   "maxTested": 25150
  },
  "stingerdrive": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 899,
   "freeFrom": null,
@@ -1232,7 +1232,7 @@
   "maxTested": 26078
  },
  "stmtuned": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 895,
   "freeFrom": null,
@@ -1240,31 +1240,31 @@
   "maxTested": 25280
  },
  "subieshop": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 1356,
+  "freeFrom": 1343,
   "paidAt": 0,
-  "maxTested": 1356
+  "maxTested": 1343
  },
  "subiesupplyco": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Toronto",
-  "fee": 1100,
+  "fee": 1000,
   "freeFrom": 25500,
-  "paidAt": 24000,
+  "paidAt": 23800,
   "maxTested": 25500
  },
  "subimods": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1499,
   "freeFrom": null,
-  "paidAt": 25796,
-  "maxTested": 25796
+  "paidAt": 25480,
+  "maxTested": 25480
  },
  "tacomalifestyle": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1499,
   "freeFrom": null,
@@ -1272,7 +1272,7 @@
   "maxTested": 25200
  },
  "tcpglobal": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 1999,
@@ -1280,23 +1280,23 @@
   "maxTested": 1999
  },
  "tegiwa": {
-  "at": "2026-11-15",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 499,
-  "freeFrom": 15575,
-  "paidAt": 15451,
-  "maxTested": 19936
+  "freeFrom": 15309,
+  "paidAt": 13621,
+  "maxTested": 17496
  },
  "theragcompany": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 999,
   "freeFrom": null,
-  "paidAt": 25200,
-  "maxTested": 25200
+  "paidAt": 25339,
+  "maxTested": 25339
  },
  "torquegt": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 1000,
   "freeFrom": 11056,
@@ -1304,7 +1304,7 @@
   "maxTested": 11056
  },
  "tranzmile": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
   "freeFrom": 329,
@@ -1312,7 +1312,7 @@
   "maxTested": 329
  },
  "turtlewax": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 500,
   "freeFrom": 3270,
@@ -1320,15 +1320,15 @@
   "maxTested": 3760
  },
  "urotuning": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 1026,
-  "freeFrom": 5135,
-  "paidAt": 4740,
-  "maxTested": 6320
+  "freeFrom": 5038,
+  "paidAt": 4580,
+  "maxTested": 7328
  },
  "vagparts": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 999,
   "freeFrom": null,
@@ -1336,15 +1336,23 @@
   "maxTested": 25431
  },
  "valvetronic": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
-  "freeFrom": 399,
+  "freeFrom": 500,
   "paidAt": 0,
-  "maxTested": 399
+  "maxTested": 500
+ },
+ "vcmperformance": {
+  "at": "2026-12-06",
+  "to": "Sydney",
+  "fee": 995,
+  "freeFrom": null,
+  "paidAt": 25876,
+  "maxTested": 25876
  },
  "venommotorsportsusa": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 2999,
@@ -1352,23 +1360,23 @@
   "maxTested": 2999
  },
  "vicoffroad": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 946,
+  "freeFrom": 995,
   "paidAt": 0,
-  "maxTested": 946
+  "maxTested": 995
  },
  "waxit": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 620,
-  "freeFrom": 15249,
-  "paidAt": 14761,
-  "maxTested": 15249
+  "freeFrom": 15320,
+  "paidAt": 14970,
+  "maxTested": 16720
  },
  "wiperblades": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "London",
   "fee": 325,
   "freeFrom": 898,
@@ -1376,7 +1384,7 @@
   "maxTested": 898
  },
  "wolfbox": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 800,
   "freeFrom": 6487,
@@ -1384,15 +1392,15 @@
   "maxTested": 7984
  },
  "zerooffset": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "Sydney",
   "fee": 0,
-  "freeFrom": 1520,
+  "freeFrom": 1900,
   "paidAt": 0,
-  "maxTested": 1520
+  "maxTested": 1900
  },
  "zzperformance": {
-  "at": "2026-11-29",
+  "at": "2026-12-06",
   "to": "New York",
   "fee": 0,
   "freeFrom": 399,
