@@ -1,3 +1,11 @@
+# PAUSED (owner, 2026-12-09)
+
+MotorCompare is paused: "cut the sites that aren't earning us money and pause our spend on them in vercel". It earned A$0.00 against A$23.69 of Vercel in the four weeks to 8 Dec 2026 and has never earned (123 eBay clicks in 30 days, 0 orders).
+Its Vercel project is paused (not deleted), the domain stays registered, and every scheduled workflow here is disabled
+(not deleted). Nothing in `data/` or this repo was removed. TCGEmpire's HQ, eBay quota and live audits no longer read it
+(TCGEmpire DECISIONS.md, 2026-12-09). Do no work here unless the owner unpauses it; to unpause: resume the Vercel project,
+enable the workflows (`gh api -X PUT repos/Specifxx/motorcompare/actions/workflows/<id>/enable`), and put the rows back in TCGEmpire.
+
 # Working in this repo
 
 MotorCompare (motorcompare.app, bought 2026-11-10; motorcompare.vercel.app 308-redirects to it, "The right part. The best
